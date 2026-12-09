@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zhongzhi Li is a Ph.D. student at the University of Georgia building reliable long-horizon AI agents through verifiable task synthesis and reinforcement learning.">
+  <meta name="description" content="Zhongzhi Li is a Ph.D. student at the University of Georgia studying how better training data can make language models and AI agents more capable and efficient.">
   <meta name="author" content="Zhongzhi Li">
   <meta name="theme-color" content="#1772d0">
   <link rel="canonical" href="https://zhongzhi660.github.io/personal_website/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Zhongzhi Li (李忠智)">
-  <meta property="og:description" content="Data-centric AI research: coverage-guided synthesis, verifiable training data, and informative agent evaluation.">
+  <meta property="og:description" content="Research on better training data for language models and AI agents, and evaluation on complex, multi-step tasks.">
   <meta property="og:url" content="https://zhongzhi660.github.io/personal_website/">
   <meta property="og:image" content="https://zhongzhi660.github.io/personal_website/images/og_card.jpg">
   <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@Zhongzhi4402952">
   <meta name="twitter:title" content="Zhongzhi Li (李忠智)">
-  <meta name="twitter:description" content="Data-centric AI research: coverage-guided synthesis, verifiable training data, and informative agent evaluation.">
+  <meta name="twitter:description" content="Research on better training data for language models and AI agents, and evaluation on complex, multi-step tasks.">
   <meta name="twitter:image" content="https://zhongzhi660.github.io/personal_website/images/og_card.jpg">
   <title>Zhongzhi Li (李忠智)</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,7 +67,7 @@
         <h1 class="name">Zhongzhi Li (<span lang="zh-Hans">李忠智</span>)</h1>
         <p>
           I am a Ph.D. student in the <a href="https://computing.uga.edu/" target="_blank" rel="noopener noreferrer">School of Computing</a> at the University of Georgia, advised by <a href="https://ninghaohello.github.io/" target="_blank" rel="noopener noreferrer">Dr. Ninghao Liu</a>. I received my M.Eng. in Aerospace Science and Technology from Fudan University.</p>
-        <p>I study how the design of <strong>training and evaluation data</strong> shapes LLM and agent capabilities. My work combines feature-guided synthesis, executable verification, and progress-aware benchmarks to improve learning efficiency and make long-horizon behavior measurable.</p>
+        <p>I study how <strong>better training data</strong> can make language models and AI agents more capable and efficient. I develop methods to generate diverse training examples, check the correctness of generated tasks, and evaluate agents on complex, multi-step work.</p>
         <p class="links">
           <a href="mailto:zl22754@uga.edu">Email</a> &nbsp;/&nbsp;
           <a href="data/resume.pdf">Resume (PDF)</a> &nbsp;/&nbsp;
@@ -91,16 +91,16 @@
       <h2 id="research">Research Contributions</h2>
       <div class="research-highlights">
         <article>
-          <h3><a href="https://arxiv.org/abs/2602.10388">Learning efficiently through feature-guided synthesis</a><span class="research-role">Less is Enough · Co-first author, listed first · ICML 2026 Oral</span></h3>
-          <p>I proposed <strong>Feature Activation Coverage</strong> to guide synthesis in sparse LLM feature space, making coverage an explicit criterion for constructing diverse training examples. <strong>2K examples</strong> achieve comparable instruction-following performance to Magpie’s 300K examples.</p>
+          <h3><a href="https://arxiv.org/abs/2602.10388">Helping models learn from fewer examples</a><span class="research-role">Less is Enough · Co-first author, listed first · ICML 2026 Oral</span></h3>
+          <p>I proposed <strong>Feature Activation Coverage</strong>, a measure of the model features covered by a dataset, and used it to guide the generation of diverse training examples. <strong>2K examples</strong> achieve comparable instruction-following performance to Magpie’s 300K examples.</p>
         </article>
         <article>
-          <h3><a href="https://arxiv.org/abs/2608.05466">Scaling verified tasks for agent training</a><span class="research-role">RST · Co-first author, listed first</span></h3>
-          <p>I co-developed recursive synthesis of <strong>37,484 verified tasks</strong> and <strong>327,189 trajectories</strong> at approximately <strong>$0.05 in generation API cost per accepted task</strong>. PPO with the synthesized environments improved Qwen3.5-27B on Terminal-Bench 2 from <strong>41.20% to 49.44%</strong>. In <a href="https://arxiv.org/html/2606.23321v2">TMax’s independent comparison</a>, RST had the highest mean TB Lite score among 12 existing datasets: <strong>63.4%</strong> with Qwen3.5-9B.</p>
+          <h3><a href="https://arxiv.org/abs/2608.05466">Generating and checking tasks for agent training</a><span class="research-role">RST · Co-first author, listed first</span></h3>
+          <p>I co-developed a system that repeatedly generates terminal tasks and checks their solutions, producing <strong>37,484 verified tasks</strong> and <strong>327,189 agent solution traces</strong> at approximately <strong>$0.05 in generation API cost per accepted task</strong>. PPO with the synthesized environments improved Qwen3.5-27B on Terminal-Bench 2 from <strong>41.20% to 49.44%</strong>. In <a href="https://arxiv.org/html/2606.23321v2">TMax’s independent comparison</a>, RST had the highest mean TB Lite score among 12 existing datasets: <strong>63.4%</strong> with Qwen3.5-9B.</p>
         </article>
         <article>
-          <h3><a href="https://arxiv.org/abs/2607.08964">Measuring progress on long-horizon tasks</a><span class="research-role">LHTB · Core contributor</span></h3>
-          <p>I designed and implemented <strong>30 of 46 tasks</strong> with dense, partial-credit grading to measure intermediate agent progress; the published study covers <strong>17 frontier models</strong>. LHTB is listed as a <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Hugging Face Official Benchmark</a>, with <strong>79K+ reported dataset downloads</strong> and <strong>43 citations</strong> in the November 2026 snapshot.</p>
+          <h3><a href="https://arxiv.org/abs/2607.08964">Testing agents on complex, multi-step tasks</a><span class="research-role">LHTB · Core contributor</span></h3>
+          <p>I designed and implemented <strong>30 of 46 tasks</strong> with scoring that credits completed steps even when an agent cannot finish the full task; the published study covers <strong>17 frontier models</strong>. LHTB is listed as a <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Hugging Face Official Benchmark</a>, with <strong>79K+ reported dataset downloads</strong> and <strong>43 citations</strong> in the November 2026 snapshot.</p>
         </article>
       </div>
     </section>
@@ -381,18 +381,13 @@
     </section>
     <h2 id="honors">Selected Honors</h2>
 
-    <p class="honors-sub-inline"><strong>Graduate studies.</strong> Received 6 scholarships.</p>
     <ul class="honors-list">
-      <li>Outstanding Graduate of Shanghai <span class="honors-date">May 2025</span></li>
-      <li>Qingyun Scholarship (Awarded annually to only 10 graduate students) <span class="honors-date">Oct 2024</span></li>
-      <li>National Scholarship (Only 1 scholarship recipient is selected from 45 students) <span class="honors-date">Jun 2023</span></li>
-    </ul>
-
-    <p class="honors-sub-inline"><strong>Undergraduate studies.</strong> Received 12 scholarships and 10 national-level competition awards.</p>
-    <ul class="honors-list">
-      <li>Outstanding Graduate of Liaoning Province <span class="honors-date">May 2022</span></li>
-      <li>School Annual Personality Scholarship (Awarded annually to only 10 undergraduate students) <span class="honors-date">Dec 2021</span></li>
-      <li>National Scholarship (Only 1 recipient is selected from 155 students) <span class="honors-date">Dec 2020</span></li>
+      <li>Outstanding Graduate of Shanghai <span class="honors-date">2025</span></li>
+      <li>Qingyun Scholarship <span class="honors-date">2024</span></li>
+      <li><strong>National Scholarship (Graduate)</strong> <span class="honors-date">2023</span></li>
+      <li>Outstanding Graduate of Liaoning Province <span class="honors-date">2022</span></li>
+      <li>School Annual Personality Scholarship <span class="honors-date">2021</span></li>
+      <li><strong>National Scholarship (Undergraduate)</strong> <span class="honors-date">2020</span></li>
     </ul>
 
     <h2 id="service">Service</h2>

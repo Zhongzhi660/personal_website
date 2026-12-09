@@ -2,7 +2,7 @@
 
 Ph.D. student in the [School of Computing](https://computing.uga.edu/) at the University of Georgia, advised by [Dr. Ninghao Liu](https://ninghaohello.github.io/). M.Eng. in Aerospace Science and Technology, Fudan University.
 
-Research on how training and evaluation data shape LLM and agent capabilities, combining feature-guided synthesis, executable verification, and progress-aware benchmarks.
+Research on how better training data can make language models and AI agents more capable and efficient, and how to evaluate agents on complex, multi-step tasks.
 
 **Website:** [zhongzhi660.github.io/personal_website](https://zhongzhi660.github.io/personal_website/)
 
