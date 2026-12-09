@@ -2,7 +2,7 @@
 
 Ph.D. student in the [School of Computing](https://computing.uga.edu/) at the University of Georgia, advised by [Dr. Ninghao Liu](https://ninghaohello.github.io/). M.Eng. in Aerospace Science and Technology, Fudan University.
 
-Research on reliable, data-efficient AI agents through verifiable task synthesis, reinforcement learning, and progress-aware evaluation.
+Data-centric AI research on coverage-guided synthesis, verifiable supervision, and informative evaluation. Data value is measured through capability gains, data and generation efficiency, and reuse beyond the original study.
 
 **Website:** [zhongzhi660.github.io/personal_website](https://zhongzhi660.github.io/personal_website/)
 
