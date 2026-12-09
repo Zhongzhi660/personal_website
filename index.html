@@ -67,7 +67,7 @@
         <h1 class="name">Zhongzhi Li (<span lang="zh-Hans">李忠智</span>)</h1>
         <p>
           I am a Ph.D. student in the <a href="https://computing.uga.edu/" target="_blank" rel="noopener noreferrer">School of Computing</a> at the University of Georgia, advised by <a href="https://ninghaohello.github.io/" target="_blank" rel="noopener noreferrer">Dr. Ninghao Liu</a>. I received my M.Eng. in Aerospace Science and Technology from Fudan University.</p>
-        <p>I study <strong>what makes data valuable for learning</strong>: coverage of model capabilities, verifiable supervision, and informative evaluation. I design data for LLMs and agents, measuring its value through <strong>capability gains, data and generation efficiency, and reuse beyond the original study</strong>.</p>
+        <p>I study how the design of <strong>training and evaluation data</strong> shapes LLM and agent capabilities. My work combines feature-guided synthesis, executable verification, and progress-aware benchmarks to improve learning efficiency and make long-horizon behavior measurable.</p>
         <p class="links">
           <a href="mailto:zl22754@uga.edu">Email</a> &nbsp;/&nbsp;
           <a href="data/resume.pdf">Resume (PDF)</a> &nbsp;/&nbsp;
@@ -88,19 +88,19 @@
     </nav>
 
     <section aria-labelledby="research">
-      <h2 id="research">Data-Centric Research Contributions</h2>
+      <h2 id="research">Research Contributions</h2>
       <div class="research-highlights">
         <article>
-          <h3><a href="https://arxiv.org/abs/2602.10388">Data coverage: value per example</a><span class="research-role">Less is Enough · Co-first author, listed first · ICML 2026 Oral</span></h3>
+          <h3><a href="https://arxiv.org/abs/2602.10388">Learning efficiently through feature-guided synthesis</a><span class="research-role">Less is Enough · Co-first author, listed first · ICML 2026 Oral</span></h3>
           <p>I proposed <strong>Feature Activation Coverage</strong> to guide synthesis in sparse LLM feature space, making coverage an explicit criterion for constructing diverse training examples. <strong>2K examples</strong> achieve comparable instruction-following performance to Magpie’s 300K examples.</p>
         </article>
         <article>
-          <h3><a href="https://arxiv.org/abs/2608.05466">Verified data: training value and reuse</a><span class="research-role">RST · Co-first author, listed first</span></h3>
+          <h3><a href="https://arxiv.org/abs/2608.05466">Scaling verified tasks for agent training</a><span class="research-role">RST · Co-first author, listed first</span></h3>
           <p>I co-developed recursive synthesis of <strong>37,484 verified tasks</strong> and <strong>327,189 trajectories</strong> at approximately <strong>$0.05 in generation API cost per accepted task</strong>. PPO with the synthesized environments improved Qwen3.5-27B on Terminal-Bench 2 from <strong>41.20% to 49.44%</strong>. In <a href="https://arxiv.org/html/2606.23321v2">TMax’s independent comparison</a>, RST had the highest mean TB Lite score among 12 existing datasets: <strong>63.4%</strong> with Qwen3.5-9B.</p>
         </article>
         <article>
-          <h3><a href="https://arxiv.org/abs/2607.08964">Evaluation data: making progress measurable</a><span class="research-role">LHTB · Core contributor</span></h3>
-          <p>I designed and implemented <strong>30 of 46 tasks</strong> with dense, partial-credit grading to measure intermediate agent progress; the published study covers <strong>17 frontier models</strong>. Listed as a <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Hugging Face Official Benchmark</a>, LHTB provides a shared evaluation resource beyond the original study.</p>
+          <h3><a href="https://arxiv.org/abs/2607.08964">Measuring progress on long-horizon tasks</a><span class="research-role">LHTB · Core contributor</span></h3>
+          <p>I designed and implemented <strong>30 of 46 tasks</strong> with dense, partial-credit grading to measure intermediate agent progress; the published study covers <strong>17 frontier models</strong>. LHTB is listed as a <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Hugging Face Official Benchmark</a>, with <strong>79K+ reported dataset downloads</strong> and <strong>43 citations</strong> in the November 2026 snapshot.</p>
         </article>
       </div>
     </section>
