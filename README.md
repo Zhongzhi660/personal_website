@@ -1,7 +1,33 @@
 # Zhongzhi Li (李忠智)
 
-I'm a Ph.D. student in the [School of Computing](https://computing.uga.edu/) at the University of Georgia, advised by [Dr. Ninghao Liu](https://ninghaohello.github.io/). I received my M.S. from Fudan University.
+Ph.D. student in the [School of Computing](https://computing.uga.edu/) at the University of Georgia, advised by [Dr. Ninghao Liu](https://ninghaohello.github.io/). M.Eng. in Aerospace Science and Technology, Fudan University.
 
-My research aims to build AI agents that reliably complete long-horizon tasks, by scaling verifiable task synthesis and post-training agents with reinforcement learning; more broadly, I study how to make foundation models interpretable, controllable, and safe.
+Research on reliable, data-efficient AI agents through verifiable task synthesis, reinforcement learning, and progress-aware evaluation.
 
-**Personal site:** [zhongzhi660.github.io/personal_website](https://zhongzhi660.github.io/personal_website/).
+**Website:** [zhongzhi660.github.io/personal_website](https://zhongzhi660.github.io/personal_website/)
+
+## Local preview
+
+This is a static website, with no JavaScript or build dependencies.
+
+```sh
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000`. Check the desktop and mobile layouts and expand the additional publications/news lists before publishing.
+
+## Keep content synchronized
+
+- `index.html`: research contributions, publications, external impact, news, and professional experience.
+- `data/resume.pdf`: the compiled resume; always copy the same artifact from the resume repository.
+- `data/research-facts.json`: factual record copied from the resume repository. It records sources, author roles, and historical snapshot dates. It does not generate HTML automatically.
+
+From the resume checkout, run:
+
+```sh
+python3 scripts/build_resume.py --website ../personal_website
+```
+
+When changing a fact, update the resume source, this site's HTML, and the factual record together. Rebuild the PDF and verify the two copies are byte-identical. Download counts are historical platform-reported figures, not unique users; keep original datasets and third-party copies separate. Distinguish equal contribution from core contribution as specified in each paper.
+
+Design originally based on [Jon Barron's website](https://github.com/jonbarron/jonbarron_website).

@@ -1,0 +1,51 @@
+{
+  "updated": "2026-12-08",
+  "education": {"fudan_degree": "M.Eng. in Aerospace Science and Technology", "graduate_national_scholarship": "2023-06"},
+  "scholar": {"citations": 735, "h_index": 14, "i10_index": 16, "snapshot": "2026-10", "source": "Latest user-provided Resume_UGA_Zhongzhi Li.pdf"},
+  "lhtb": {
+    "role": "Core contributor",
+    "tasks": 46,
+    "categories": 9,
+    "personal_task_contributions": 30,
+    "personal_lhtb2_added_task_contributions": 12,
+    "lhtb2_added_tasks": 31,
+    "published_models": 17,
+    "reported_downloads_min": 79000,
+    "citations": 43,
+    "combined_post_views": 12800000,
+    "impact_snapshot": "2026-11",
+    "impact_source": "User-provided LHTB impact slide, 微信图片_20261124171112_499_2.png",
+    "contribution_source": "User-provided resume source main.tex (30/46 and 12/31); revised PDF confirms over half of 46",
+    "paper": "https://arxiv.org/html/2607.08964v3",
+    "official_benchmark": "https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench"
+  },
+  "rst": {
+    "role": "Co-first author, listed first",
+    "tasks": 37484,
+    "trajectories": 327189,
+    "rounds": 15,
+    "generation_api_cost_usd_per_accepted_task": 0.05,
+    "ppo_model": "Qwen3.5-27B",
+    "ppo_benchmark": "Terminal-Bench 2",
+    "ppo_baseline_percent": 41.20,
+    "ppo_result_percent": 49.44,
+    "paper": "https://arxiv.org/abs/2608.05466v4",
+    "external_evaluation": {"study": "TMax", "model": "Qwen3.5-9B", "benchmark": "Terminal-Bench Lite", "mean": 63.4, "std": 1.8, "rank_scope": "Highest mean among 12 existing training datasets; excludes TMax's newly proposed dataset", "tmax_new_dataset_mean": 65.6, "source": "https://arxiv.org/html/2606.23321v2"},
+    "original_task_and_trajectory_reported_downloads_min": 23000,
+    "laion_subset_reported_downloads_min": 44000,
+    "impact_snapshot": "2026-11",
+    "impact_source": "User-provided RST impact slide, 微信图片_20261124171125_500_2.png",
+    "depth_audit": "https://arxiv.org/html/2611.01927v1"
+  },
+  "less_is_enough": {"role": "Co-first author, listed first", "title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders", "venue": "ICML 2026 Oral", "examples": 2000, "comparison_examples": 300000, "source": "https://arxiv.org/abs/2602.10388"},
+  "swr": {"role": "Co-first author, listed first", "tasks": 3000, "workflows": 500, "domains": 6, "source": "https://arxiv.org/html/2610.02710v2"},
+  "rsr": {"role": "Core contributor", "source": "https://arxiv.org/html/2610.02826v1"},
+  "service": {"review_rounds": 48, "venues": 14},
+  "notes": [
+    "Download counts are historical platform-reported snapshots, not unique users or established lifetime totals. The exact rolling window is not visible in the supplied slides.",
+    "Do not sum downloads from original datasets and mirrors or interpret them as independent users.",
+    "49.44 is the public RST result. The revised user PDF's 49.81 was replaced to match the published paper.",
+    "Scholar snapshot and scholarship date follow the latest supplied PDF, which supersedes the older main.tex.",
+    "Core contribution and equal contribution are distinct author designations."
+  ]
+}

@@ -44,6 +44,7 @@
     },
     "email": "mailto:zl22754@uga.edu",
     "sameAs": [
+      "https://scholar.google.com/citations?user=tZTDtW4AAAAJ",
       "https://github.com/Zhongzhi660",
       "https://huggingface.co/Zhongzhi1228",
       "https://x.com/Zhongzhi4402952",
@@ -63,13 +64,15 @@
   <main class="container" id="main-content">
     <div class="header-block">
       <div class="header-info">
-        <p class="name">Zhongzhi Li (<span lang="zh-Hans">李忠智</span>)</p>
+        <h1 class="name">Zhongzhi Li (<span lang="zh-Hans">李忠智</span>)</h1>
         <p>
-          I am a Ph.D. student in the <a href="https://computing.uga.edu/" target="_blank" rel="noopener noreferrer">School of Computing</a> at the University of Georgia, advised by <a href="https://ninghaohello.github.io/" target="_blank" rel="noopener noreferrer">Dr. Ninghao Liu</a>. I received my M.S. from the <a href="https://ciram.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">School of Intelligent Robotics and Advanced Manufacturing Innovation</a> at Fudan University. My research aims to build AI agents that reliably complete long-horizon tasks, by scaling verifiable task synthesis and post-training agents with reinforcement learning; more broadly, I study how to make foundation models interpretable, controllable, and safe.
+          I am a Ph.D. student in the <a href="https://computing.uga.edu/" target="_blank" rel="noopener noreferrer">School of Computing</a> at the University of Georgia, advised by <a href="https://ninghaohello.github.io/" target="_blank" rel="noopener noreferrer">Dr. Ninghao Liu</a>. I received my M.Eng. in Aerospace Science and Technology from Fudan University.</p>
+        <p>I build <strong>reliable, data-efficient AI agents</strong> through verifiable task synthesis, reinforcement learning, and progress-aware evaluation. My work connects feature-guided LLM post-training with long-horizon agent learning, building on earlier research in fault diagnosis for safety-critical systems.
         </p>
         <p class="links">
           <a href="mailto:zl22754@uga.edu">Email</a> &nbsp;/&nbsp;
-          <a href="data/resume.pdf">Resume</a> &nbsp;/&nbsp;
+          <a href="data/resume.pdf">Resume (PDF)</a> &nbsp;/&nbsp;
+          <a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> &nbsp;/&nbsp;
           <a href="https://x.com/Zhongzhi4402952" target="_blank" rel="noopener noreferrer">X</a> &nbsp;/&nbsp;
           <a href="https://github.com/Zhongzhi660" target="_blank" rel="noopener noreferrer">GitHub</a> &nbsp;/&nbsp;
           <a href="https://huggingface.co/Zhongzhi1228" target="_blank" rel="noopener noreferrer">Hugging Face</a> &nbsp;/&nbsp;
@@ -77,126 +80,83 @@
         </p>
       </div>
       <div class="header-photo">
-        <img src="images/me.jpg" alt="Zhongzhi Li" width="260" height="332">
+        <img src="images/me.jpg" alt="Zhongzhi Li" width="640" height="480">
       </div>
     </div>
 
     <nav class="section-nav" aria-label="Section navigation">
-      <a href="#impact">Impact</a>
-      <a href="#news">News</a>
-      <a href="#publications">Publications</a>
-      <a href="#honors">Honors &amp; Experience</a>
-      <a href="#service">Service</a>
-      <a href="#coverage">Media Coverage</a>
+      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#impact">Impact</a><a href="#news">News</a><a href="#experience">Experience</a><a href="#honors">Honors</a><a href="#service">Service</a>
     </nav>
 
-    <h2 id="impact">Research Impact</h2>
-
-    <p class="section-intro">AI agents are now asked to carry out long, multi-step work, yet the field lacked good ways to <strong>measure</strong> such work and affordable data to <strong>train</strong> for it. Our benchmark and data address both. Within about three months of release, other groups were evaluating on the benchmark, training on the data, and building on the methods.</p>
-
-    <p class="impact-orgs"><span class="impact-orgs-label">Used or cited by researchers at</span> Ai2 · University of Washington · Microsoft Research · Alibaba Qwen · IBM Research · Carnegie Mellon · Stanford · Oxford · Johns Hopkins · Notre Dame · Salesforce AI Research · NVIDIA · Perplexity · Prime Intellect · LAION, and others.</p>
-
-    <div class="impact-block">
-      <p class="impact-title"><a href="https://zli12321.github.io/LHTB/" target="_blank" rel="noopener noreferrer">Long-Horizon-Terminal-Bench (LHTB)</a> <span class="impact-paper-links"><a href="https://arxiv.org/abs/2607.08964" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://arxiv.org/abs/2610.14146" target="_blank" rel="noopener noreferrer">LHTB 2.0</a></span></p>
-      <p class="impact-headline">Most agent benchmarks use short tasks graded pass/fail, so they cannot show how far an agent gets on hours of real work. LHTB grades partial progress on 46 long tasks. Frontier-model runs average about <strong>90 minutes and 9.8M tokens</strong> per task, and even the strongest model earns near-full credit on only <strong>28%</strong> of tasks, which leaves clear room to measure future progress.</p>
-      <ul class="impact-list">
-        <li><strong>Adopted as evaluation infrastructure.</strong> Hugging Face lists it as an <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench" target="_blank" rel="noopener noreferrer">Official Benchmark</a>, one of <a href="https://huggingface.co/datasets?benchmark=benchmark:official" target="_blank" rel="noopener noreferrer">59</a> alongside Humanity's Last Exam and SWE-bench Verified. It runs in <a href="https://meridianlabs-ai.github.io/inspect_harbor/registry/long_horizon_terminal_bench.html" target="_blank" rel="noopener noreferrer">Inspect</a>, the evaluation framework of the <strong>UK AI Security Institute</strong>, and its <a href="https://zli12321.github.io/LHTB/leaderboard.html" target="_blank" rel="noopener noreferrer">leaderboard</a> ranks 17 frontier models from xAI, Anthropic, OpenAI, and Google.</li>
-        <li><strong>Used by independent researchers.</strong> <a href="https://arxiv.org/abs/2610.17616" target="_blank" rel="noopener noreferrer"><em>StateHarness</em></a> (Notre Dame, Penn), <a href="https://arxiv.org/abs/2611.10884" target="_blank" rel="noopener noreferrer"><em>Keeping LLM Agents on Procedure</em></a> (Zhejiang, Oxford), <a href="https://arxiv.org/abs/2609.34649" target="_blank" rel="noopener noreferrer"><em>Beyond Skill Evolution</em></a> (Fudan), <a href="https://arxiv.org/abs/2609.16887" target="_blank" rel="noopener noreferrer"><em>QART</em></a> (CUHK-Shenzhen), and <a href="https://arxiv.org/abs/2609.32776" target="_blank" rel="noopener noreferrer"><em>On the Behavioral Traits of LLM Agents</em></a> (UNSW, Johns Hopkins, CMU) run experiments on it, and the survey <a href="https://arxiv.org/abs/2608.20485" target="_blank" rel="noopener noreferrer"><em>Terminal Agents</em></a> covers it. Open-source agents <a href="https://loopx-project.github.io/loopx/benchmarks/lhtb/" target="_blank" rel="noopener noreferrer">LoopX</a> and <a href="https://github.com/getkimchi/kimchi/pull/1179" target="_blank" rel="noopener noreferrer">Kimchi</a> test their systems on it.</li>
-        <li><strong>Reach.</strong> When Grok 4.5 took first place, <strong>@elonmusk</strong> shared the result three times (<a href="https://x.com/elonmusk/status/2076909201524203973" target="_blank" rel="noopener noreferrer">Jul 14</a>, <a href="https://x.com/elonmusk/status/2077412964231991420" target="_blank" rel="noopener noreferrer">15</a>, <a href="https://x.com/elonmusk/status/2079430412837757338" target="_blank" rel="noopener noreferrer">21</a>; 12.8M views). Featured in <a href="https://tldr.tech/ai/2026-07-14" target="_blank" rel="noopener noreferrer">TLDR AI</a>, with <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench" target="_blank" rel="noopener noreferrer">68K+ downloads</a> and <a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ" target="_blank" rel="noopener noreferrer">35 citations</a>.</li>
-      </ul>
-    </div>
-
-    <div class="impact-block">
-      <p class="impact-title"><a href="https://zhongzhi660.github.io/recursive-verified-synthesis-site/" target="_blank" rel="noopener noreferrer">Recursive Synthesis (RST)</a> <span class="impact-paper-links"><a href="https://arxiv.org/abs/2608.05466" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis" target="_blank" rel="noopener noreferrer">data</a></span></p>
-      <p class="impact-headline">Long-horizon training tasks have mostly been written by hand, at hundreds to thousands of dollars each. RST grows verified tasks automatically and re-checks each one in a fresh sandbox. It produced <strong>37,484 tasks</strong>, about 2.5 times the largest earlier automated set in our comparison, at about <strong>$0.05</strong> per task.</p>
-      <ul class="impact-list">
-        <li><strong>Independently validated.</strong> In <a href="https://arxiv.org/abs/2606.23321" target="_blank" rel="noopener noreferrer"><em>Tmax</em></a> (Ai2, University of Washington), the same model was trained with RL on each of 12 existing terminal datasets, and RST data gave the <strong>highest Terminal-Bench Lite score</strong> (63.4, up from 49.4). An audit in <a href="https://arxiv.org/abs/2611.01927" target="_blank" rel="noopener noreferrer"><em>Is Your Long-Horizon Benchmark Really Deep?</em></a> (Notre Dame, CMU, IBM Research, Microsoft Research, and others) found that RST has <strong>"the deepest synthetic tasks"</strong>, with a larger share of tasks that need five or more turns than two datasets written by people.</li>
-        <li><strong>A reference design for later work.</strong> <a href="https://arxiv.org/abs/2610.14163" target="_blank" rel="noopener noreferrer"><em>AutoEnvScaling</em></a> (Microsoft) builds a baseline following RST, <a href="https://arxiv.org/abs/2609.04148" target="_blank" rel="noopener noreferrer"><em>Terminal-Universe</em></a> (Alibaba Qwen) compares against it, and <a href="https://arxiv.org/abs/2610.41479" target="_blank" rel="noopener noreferrer"><em>EvoMCP</em></a> (Shanghai Jiao Tong, Ant Group) writes: "Our work builds on this line."</li>
-        <li><strong>Shared training data.</strong> Republished or rebuilt by <a href="https://huggingface.co/datasets/PrimeIntellect/Recursive-Task-Synthesis" target="_blank" rel="noopener noreferrer">Prime Intellect</a>, the <a href="https://huggingface.co/datasets/TMaxxx/agent-task-recursive-task-synthesis" target="_blank" rel="noopener noreferrer">Tmax team</a>, <a href="https://huggingface.co/datasets/open-athena/recursive-task-synthesis-glm-5.3-rollouts" target="_blank" rel="noopener noreferrer">Open Athena</a>, and <a href="https://huggingface.co/datasets/laion/rts-1k-rootless-apptainer" target="_blank" rel="noopener noreferrer">LAION</a>, whose validated subset alone has 44K+ downloads. Covered in a deep dive by <a href="https://alphasignal.ai/news/when-to-gate-recursive-terminal-task-synthesis" target="_blank" rel="noopener noreferrer">AlphaSignal</a>.</li>
-      </ul>
-    </div>
-
-    <div class="impact-block">
-      <p class="impact-title"><a href="https://website-sigma-three-35.vercel.app/" target="_blank" rel="noopener noreferrer">Less is Enough</a> <span class="impact-paper-links"><a href="https://arxiv.org/abs/2602.10388" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://github.com/Zhongzhi660/FAC-Synthesis" target="_blank" rel="noopener noreferrer">code</a></span></p>
-      <p class="impact-headline">Counting different words and phrases does not tell how useful a dataset will be for training. We measure diversity in the model's own internal features and synthesize data to fill the gaps: <strong>2K</strong> examples match <a href="https://arxiv.org/abs/2406.08464" target="_blank" rel="noopener noreferrer"><em>Magpie</em></a>, which uses <strong>300K</strong>, on instruction following, about 1/150 of the data.</p>
-      <ul class="impact-list">
-        <li><strong>Recognition.</strong> <a href="https://icml.cc/virtual/2026/events/oral" target="_blank" rel="noopener noreferrer">ICML 2026 Oral</a> (top 0.7%), <a href="https://x.com/huggingface/status/2026011044812865932" target="_blank" rel="noopener noreferrer">#1 Paper of the Week</a> on Hugging Face, and covered by <a href="https://mp.weixin.qq.com/s/tk_cZIz-_ErJtyNhUpiS0g" target="_blank" rel="noopener noreferrer">PaperWeekly</a> and <a href="https://www.linkedin.com/pulse/tai-192-ai-enters-scientific-discovery-q0mje/" target="_blank" rel="noopener noreferrer">Towards AI</a>.</li>
-      </ul>
-    </div>
-    <p class="impact-note">Figures as of November 2026.</p>
-
-    <h2 id="news">News</h2>
-    <ul class="news-list">
-      <li class="news-item">
-        <span class="news-date">2026-11</span>
-        <span class="news-badge news-badge-benchmark">Impact</span>
-        <a href="https://arxiv.org/abs/2606.23321" target="_blank" rel="noopener noreferrer">Tmax</a> (Ai2 and UW) trained the same model on 12 existing terminal datasets: <strong>Recursive Synthesis</strong> data gave the highest Terminal-Bench Lite score of the 12.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-11</span>
-        <span class="news-badge news-badge-benchmark">Impact</span>
-        A <a href="https://arxiv.org/abs/2611.01927" target="_blank" rel="noopener noreferrer">six-dataset audit</a> by researchers at Notre Dame, CMU, IBM Research, USC, Microsoft Research, and others found that Recursive Synthesis has <strong>"the deepest synthetic tasks"</strong>.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-10</span>
-        <span class="news-badge news-badge-release">arXiv 2026</span>
-        Released five papers on long-horizon terminal agents: <a href="https://arxiv.org/abs/2610.14146" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Long-Horizon-Terminal-Bench 2.0</a>, <a href="https://arxiv.org/abs/2610.02710" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Self-Supervised Scaling of Terminal Environments</a>, <a href="https://arxiv.org/abs/2610.02826" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Recursive Self-Rewrite</a>, <a href="https://arxiv.org/abs/2610.22192" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Terminal-RSI</a>, and <a href="https://arxiv.org/abs/2610.27435" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Harness Self-Evolution</a>.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-09</span>
-        <span class="news-badge news-badge-release">arXiv 2026</span>
-        Released <a href="https://arxiv.org/abs/2609.11042" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">T1</a>, a 122B Mixture-of-Experts terminal agent trained with reinforcement learning that raises Terminal-Bench 2.1 from 43.8% to 64.0%.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-08</span>
-        <span class="news-badge news-badge-accept">EMNLP 2026</span>
-        <a href="https://openreview.net/forum?id=bCyT37aWP2" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Beyond Prompts: Discovering Jailbreak Motifs in Sparse Feature Space</a> was accepted to the <strong>Main Conference of EMNLP 2026</strong>.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-08</span>
-        <span class="news-badge news-badge-release">arXiv 2026</span>
-        Released <a href="https://arxiv.org/abs/2608.05466" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Recursive Synthesis for Long-Horizon Terminal Tasks</a>, together with <strong>37,484</strong> verified terminal tasks and <strong>327,189</strong> agent trajectories. Ranked <strong class="news-highlight-red">#1 Paper of the Week</strong> on <a href="https://huggingface.co/papers/2608.05466" target="_blank" rel="noopener noreferrer">Hugging Face</a> (Aug 2–8).
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-07</span>
-        <span class="news-badge news-badge-release">arXiv 2026</span>
-        Released <a href="https://arxiv.org/abs/2607.18722" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Stale but Stable</a>, introducing staleness-adaptive trust regions for stabilizing asynchronous reinforcement learning.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-07</span>
-        <span class="news-badge news-badge-release">arXiv 2026</span>
-        Released <a href="https://arxiv.org/abs/2607.13285" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Harness Handbook</a>, a behavior-centric framework for locating and editing distributed behavior in evolving agent harnesses.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-07</span>
-        <span class="news-badge news-badge-benchmark">Benchmark</span>
-        Released <a href="https://arxiv.org/abs/2607.08964" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Long-Horizon-Terminal-Bench</a>, a benchmark of <strong>46</strong> tasks across nine categories for evaluating sustained terminal-agent work. Shared <strong>three times</strong> by <strong>@elonmusk</strong> on X (<a href="https://x.com/elonmusk/status/2076909201524203973" target="_blank" rel="noopener noreferrer">Jul 14</a>, <a href="https://x.com/elonmusk/status/2077412964231991420" target="_blank" rel="noopener noreferrer">Jul 15</a>, <a href="https://x.com/elonmusk/status/2079430412837757338" target="_blank" rel="noopener noreferrer">Jul 21</a>; 12.8M combined views).
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-05</span>
-        <span class="news-badge news-badge-oral">ICML 2026 · Oral</span>
-        <a href="https://arxiv.org/abs/2602.10388" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Less is Enough</a> was accepted to <strong>ICML 2026</strong> as an <strong>Oral</strong> presentation <span class="news-highlight-red">(top 0.7%)</span>.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-05</span>
-        <span class="news-badge news-badge-career">Internship</span>
-        Joined <a href="https://www.tencent.com/en-us/" target="_blank" rel="noopener noreferrer"><strong>Tencent</strong></a> as an Agent Algorithm Intern, focusing on agent training optimization, data synthesis, trajectory analysis, and evaluation for long-horizon task-solving agents.
-      </li>
-      <li class="news-item">
-        <span class="news-date">2026-02</span>
-        <span class="news-badge news-badge-release">arXiv 2026</span>
-        <a href="https://arxiv.org/abs/2602.10388" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Less is Enough: Synthesizing Diverse Data in Feature Space of LLMs</a> released on arXiv and ranked <strong class="news-highlight-red">#1 Paper of the Week</strong> on Hugging Face (Feb 16–22).
-      </li>
-      <li class="news-item">
-        <span class="news-date">2025-08</span>
-        <span class="news-badge news-badge-career">Milestone</span>
-        Joined the School of Computing at the <strong>University of Georgia</strong> as a Research Assistant.
-      </li>
-    </ul>
-
+    <section aria-labelledby="research">
+      <h2 id="research">Research Contributions</h2>
+      <div class="research-highlights">
+        <article>
+          <h3><a href="https://arxiv.org/abs/2607.08964">Measuring sustained agent progress</a><span class="research-role">LHTB · Core contributor</span></h3>
+          <p>I designed and implemented <strong>30 of 46 tasks</strong> for dense, partial-credit evaluation; the published study covers <strong>17 frontier models</strong>. LHTB is listed as a <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Hugging Face Official Benchmark</a>.</p>
+        </article>
+        <article>
+          <h3><a href="https://arxiv.org/abs/2608.05466">Scaling verifiable training tasks</a><span class="research-role">RST · Co-first author, listed first</span></h3>
+          <p>I co-developed recursive synthesis of <strong>37,484 verified tasks</strong> and <strong>327,189 trajectories</strong>. In <a href="https://arxiv.org/html/2606.23321v2">TMax’s independent comparison</a>, RST had the highest mean TB Lite score among 12 existing datasets: <strong>63.4%</strong>.</p>
+        </article>
+        <article>
+          <h3><a href="https://arxiv.org/abs/2602.10388">Learning from better-covered data</a><span class="research-role">Less is Enough · Co-first author, listed first · ICML 2026 Oral</span></h3>
+          <p>I proposed <strong>Feature Activation Coverage</strong> to guide synthesis in sparse LLM feature space: <strong>2K examples</strong> achieve comparable instruction-following performance to Magpie’s 300K examples.</p>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="publications">
     <h2 id="publications">Selected Publications</h2>
-
-    <table class="papers">
+    <p class="section-intro compact-intro"><a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ">Google Scholar</a>: <strong>735 citations · h-index 14 · i10-index 16</strong> <span class="snapshot-date">(October 2026 snapshot)</span>.</p>
+    <table class="papers" role="presentation">
+      <tr>
+        <td class="paper-image">
+          <img src="images/paper_lessisenough.jpg" alt="Less is Enough" loading="lazy" decoding="async">
+        </td>
+        <td class="paper-text">
+          <span class="paper-venue venue-oral">ICML 2026 · Oral</span>
+          <p class="papertitle"><a href="https://website-sigma-three-35.vercel.app/" target="_blank" rel="noopener noreferrer">Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders</a></p>
+          <p><strong>Zhongzhi Li</strong>*, Xuansheng Wu*, Yijiang Li, Lijie Hu, Ninghao Liu.</p>
+          <p><a href="https://website-sigma-three-35.vercel.app/" target="_blank" rel="noopener noreferrer">project page</a> / <a href="https://arxiv.org/abs/2602.10388" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://github.com/Zhongzhi660/FAC-Synthesis" target="_blank" rel="noopener noreferrer">code</a></p>
+          <p>We introduce Feature Activation Coverage (FAC) and a diversity-driven data synthesis framework that improves data diversity and downstream performance on instruction following, toxicity detection, reward modeling, and behavior steering.</p>
+        </td>
+      </tr>
+      <tr>
+        <td class="paper-image">
+          <img src="images/paper_rst.svg" alt="Recursive synthesis pipeline for long-horizon terminal tasks" loading="lazy" decoding="async">
+        </td>
+        <td class="paper-text">
+          <span class="paper-venue venue-arxiv">arXiv 2026</span>
+          <p class="papertitle"><a href="https://zhongzhi660.github.io/recursive-verified-synthesis-site/" target="_blank" rel="noopener noreferrer">Recursive Synthesis for Long-Horizon Terminal Tasks</a></p>
+          <p><strong>Zhongzhi Li</strong>*, Yucheng Shi*, Zongxia Li*, et al.</p>
+          <p><a href="https://zhongzhi660.github.io/recursive-verified-synthesis-site/" target="_blank" rel="noopener noreferrer">project page</a> / <a href="https://arxiv.org/abs/2608.05466" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://huggingface.co/papers/2608.05466" target="_blank" rel="noopener noreferrer">Hugging Face</a> / <a href="https://huggingface.co/collections/Zhongzhi1228/recursive-task-synthesis" target="_blank" rel="noopener noreferrer">data &amp; models</a></p>
+          <p>We introduce Recursive Synthetic Terminal Tasks (RST), a solution-first framework that recursively constructs and validates long-horizon terminal tasks. Across 15 rounds, RST produces 37,484 verified tasks and 327,189 trajectories at approximately $0.05 in generation API cost per accepted task. PPO training improves Qwen3.5-27B on Terminal-Bench 2 from <strong>41.20% to 49.44%</strong>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td class="paper-image">
+          <img src="images/paper_lhtb.png" alt="Long-Horizon-Terminal-Bench task and grading pipeline" loading="lazy" decoding="async">
+        </td>
+        <td class="paper-text">
+          <span class="paper-venue venue-benchmark">Benchmark · arXiv 2026</span>
+          <p class="papertitle"><a href="https://zli12321.github.io/LHTB/" target="_blank" rel="noopener noreferrer">Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading</a></p>
+          <p>Zongxia Li†, <strong>Zhongzhi Li</strong>†, Yucheng Shi†, et al.</p>
+          <p><a href="https://zli12321.github.io/LHTB/" target="_blank" rel="noopener noreferrer">project page</a> / <a href="https://arxiv.org/abs/2607.08964" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://github.com/zli12321/LHTB" target="_blank" rel="noopener noreferrer">code</a> / <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench" target="_blank" rel="noopener noreferrer">dataset</a> / <a href="https://zli12321.github.io/LHTB/leaderboard.html" target="_blank" rel="noopener noreferrer">leaderboard</a></p>
+          <p>We introduce a benchmark of 46 long-horizon terminal tasks across nine categories, with dense partial-credit grading for measuring progress through workflows that require hundreds of interactions.</p>
+        </td>
+      </tr>
+      <tr>
+        <td class="paper-image">
+          <img src="images/paper_swr.png" alt="Per-domain success of frontier models on software-in-the-loop reconstruction tasks" loading="lazy" decoding="async">
+        </td>
+        <td class="paper-text">
+          <span class="paper-venue venue-arxiv">arXiv 2026</span>
+          <p class="papertitle"><a href="https://arxiv.org/abs/2610.02710" target="_blank" rel="noopener noreferrer">Self-Supervised Scaling of Terminal Environments for Scientific Domains</a></p>
+          <p><strong>Zhongzhi Li</strong>*, Yucheng Shi*, Zongxia Li*, et al.</p>
+          <p><a href="https://arxiv.org/abs/2610.02710" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+          <p>We introduce software-in-the-loop reconstruction, which builds verifiable terminal environments from existing scientific software (3,000 tasks from 500 workflows across six domains). Fine-tuning Qwen3.8-27B on the resulting trajectories raises Terminal-Bench 2 from 47.94% to 53.56%.</p>
+        </td>
+      </tr>
       <tr>
         <td class="paper-image">
           <img src="images/paper_jailbreak_motifs.jpg" alt="Four-stage pipeline for discovering jailbreak motifs via SAE features, NMF motifs, motif-guided data synthesis, and DPO training" loading="lazy" decoding="async">
@@ -209,6 +169,8 @@
           <p>We study jailbreak behavior through sparse feature-space motifs, moving beyond surface prompt patterns toward interpretable feature-level mechanisms for understanding and auditing model safety.</p>
         </td>
       </tr>
+    </table>
+    <details class="archive-list"><summary>More publications (8)</summary><table class="papers" role="presentation">
       <tr>
         <td class="paper-image">
           <img src="images/paper_harness_self_evolution.png" alt="RiseHarness workflow for recording runs, finding common problems, designing and testing harness improvements" loading="lazy" decoding="async">
@@ -252,21 +214,9 @@
         <td class="paper-text">
           <span class="paper-venue venue-arxiv">arXiv 2026</span>
           <p class="papertitle"><a href="https://arxiv.org/abs/2610.02826" target="_blank" rel="noopener noreferrer">Scaling Trajectories for Complex Tasks through Recursive Self-Rewrite</a></p>
-          <p>Zongxia Li*, Yucheng Shi*, <strong>Zhongzhi Li</strong>*, et al.</p>
+          <p>Zongxia Li†, Yucheng Shi†, <strong>Zhongzhi Li</strong>†, et al.</p>
           <p><a href="https://arxiv.org/abs/2610.02826" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://huggingface.co/IntelligenceLab/RSR-27B" target="_blank" rel="noopener noreferrer">model</a></p>
           <p>We propose Recursive Self-Rewrite (RSR), which turns harness-assisted successes into 11,094 trajectories for a general harness. Fine-tuning Qwen-3.8-27B on them raises Terminal-Bench 2 pass@3 from 57.0% to 74.2%.</p>
-        </td>
-      </tr>
-      <tr>
-        <td class="paper-image">
-          <img src="images/paper_swr.png" alt="Per-domain success of frontier models on software-in-the-loop reconstruction tasks" loading="lazy" decoding="async">
-        </td>
-        <td class="paper-text">
-          <span class="paper-venue venue-arxiv">arXiv 2026</span>
-          <p class="papertitle"><a href="https://arxiv.org/abs/2610.02710" target="_blank" rel="noopener noreferrer">Self-Supervised Scaling of Terminal Environments for Scientific Domains</a></p>
-          <p><strong>Zhongzhi Li</strong>, Yucheng Shi, Zongxia Li, et al.</p>
-          <p><a href="https://arxiv.org/abs/2610.02710" target="_blank" rel="noopener noreferrer">arXiv</a></p>
-          <p>We introduce software-in-the-loop reconstruction, which builds verifiable terminal environments from existing scientific software (500 workflows, six domains). Fine-tuning Qwen3.8-27B on the resulting trajectories raises Terminal-Bench 2 from 47.94% to 53.56%.</p>
         </td>
       </tr>
       <tr>
@@ -279,18 +229,6 @@
           <p>Junyao Yang, Yucheng Shi, <strong>Zhongzhi Li</strong>, et al.</p>
           <p><a href="https://arxiv.org/abs/2609.11042" target="_blank" rel="noopener noreferrer">arXiv</a></p>
           <p>We train T1, a 122B Mixture-of-Experts terminal agent, with reinforcement learning over up to 300+ tool-call turns per task. It raises Terminal-Bench 2.1 from 43.8% to 64.0% and surpasses GPT-5.4 and GLM-5.1 on Long-Horizon-Terminal-Bench.</p>
-        </td>
-      </tr>
-      <tr>
-        <td class="paper-image">
-          <img src="images/paper_rst.svg" alt="Recursive synthesis pipeline for long-horizon terminal tasks" loading="lazy" decoding="async">
-        </td>
-        <td class="paper-text">
-          <span class="paper-venue venue-arxiv">arXiv 2026</span>
-          <p class="papertitle"><a href="https://zhongzhi660.github.io/recursive-verified-synthesis-site/" target="_blank" rel="noopener noreferrer">Recursive Synthesis for Long-Horizon Terminal Tasks</a></p>
-          <p><strong>Zhongzhi Li</strong>*, Yucheng Shi*, Zongxia Li*, et al.</p>
-          <p><a href="https://zhongzhi660.github.io/recursive-verified-synthesis-site/" target="_blank" rel="noopener noreferrer">project page</a> / <a href="https://arxiv.org/abs/2608.05466" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://huggingface.co/papers/2608.05466" target="_blank" rel="noopener noreferrer">Hugging Face</a> / <a href="https://huggingface.co/collections/Zhongzhi1228/recursive-task-synthesis" target="_blank" rel="noopener noreferrer">data &amp; models</a></p>
-          <p>We introduce Recursive Synthetic Terminal Tasks (RST), a solution-first framework that recursively constructs and validates long-horizon terminal tasks. Across 15 rounds, RST produces 37,484 verified tasks and 327,189 agent trajectories that support both supervised and reinforcement learning.</p>
         </td>
       </tr>
       <tr>
@@ -319,30 +257,6 @@
       </tr>
       <tr>
         <td class="paper-image">
-          <img src="images/paper_lhtb.png" alt="Long-Horizon-Terminal-Bench task and grading pipeline" loading="lazy" decoding="async">
-        </td>
-        <td class="paper-text">
-          <span class="paper-venue venue-benchmark">Benchmark · arXiv 2026</span>
-          <p class="papertitle"><a href="https://zli12321.github.io/LHTB/" target="_blank" rel="noopener noreferrer">Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading</a></p>
-          <p>Zongxia Li*, <strong>Zhongzhi Li</strong>*, Yucheng Shi*, et al.</p>
-          <p><a href="https://zli12321.github.io/LHTB/" target="_blank" rel="noopener noreferrer">project page</a> / <a href="https://arxiv.org/abs/2607.08964" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://github.com/zli12321/LHTB" target="_blank" rel="noopener noreferrer">code</a> / <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench" target="_blank" rel="noopener noreferrer">dataset</a> / <a href="https://zli12321.github.io/LHTB/leaderboard.html" target="_blank" rel="noopener noreferrer">leaderboard</a></p>
-          <p>We introduce a benchmark of 46 long-horizon terminal tasks across nine categories, with dense partial-credit grading for measuring progress through workflows that require hundreds of interactions.</p>
-        </td>
-      </tr>
-      <tr>
-        <td class="paper-image">
-          <img src="images/paper_lessisenough.jpg" alt="Less is Enough" loading="lazy" decoding="async">
-        </td>
-        <td class="paper-text">
-          <span class="paper-venue venue-oral">ICML 2026 · Oral</span>
-          <p class="papertitle"><a href="https://website-sigma-three-35.vercel.app/" target="_blank" rel="noopener noreferrer">Less is Enough: Synthesizing Diverse Data in Feature Space of LLMs</a></p>
-          <p><strong>Zhongzhi Li</strong>*, Xuansheng Wu*, Yijiang Li, Lijie Hu, Ninghao Liu.</p>
-          <p><a href="https://website-sigma-three-35.vercel.app/" target="_blank" rel="noopener noreferrer">project page</a> / <a href="https://arxiv.org/abs/2602.10388" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://github.com/Zhongzhi660/FAC-Synthesis" target="_blank" rel="noopener noreferrer">code</a></p>
-          <p>We introduce Feature Activation Coverage (FAC) and a diversity-driven data synthesis framework that improves data diversity and downstream performance on instruction following, toxicity detection, reward modeling, and behavior steering.</p>
-        </td>
-      </tr>
-      <tr>
-        <td class="paper-image">
           <img src="images/paper_neurocomputing.jpg" alt="Neurocomputing paper overview" loading="lazy" decoding="async">
         </td>
         <td class="paper-text">
@@ -352,10 +266,121 @@
           <p><a href="https://www.sciencedirect.com/science/article/pii/S0925231225020363" target="_blank" rel="noopener noreferrer">paper</a></p>
         </td>
       </tr>
-    </table>
-    <p class="publication-note">* Equal contribution.</p>
+    </table></details>
+    <p class="publication-note">* Equal contribution. † Core contribution (as designated in the paper).</p>
+    </section>
 
-    <h2 id="honors">Honors &amp; Experience</h2>
+    <section aria-labelledby="impact">
+      <h2 id="impact">External Adoption &amp; Research Impact</h2>
+      <p class="section-intro">Independent evaluations and reuse of our benchmarks and training data.</p>
+      <div class="impact-block">
+        <h3 class="impact-title">Long-Horizon-Terminal-Bench</h3>
+        <ul class="impact-list">
+          <li><strong>Evaluation infrastructure.</strong> Listed as a <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Hugging Face Official Benchmark</a>. The published <a href="https://arxiv.org/html/2607.08964v3">LHTB study</a> evaluates 17 frontier models; the <a href="https://zli12321.github.io/LHTB/leaderboard.html">live leaderboard</a> tracks subsequent results.</li>
+          <li><strong>Research use.</strong> Evaluations appear in <a href="https://arxiv.org/abs/2610.17616">StateHarness</a>, <a href="https://arxiv.org/abs/2611.10884">Keeping LLM Agents on Procedure</a>, <a href="https://arxiv.org/abs/2609.34649">Beyond Skill Evolution</a>, and <a href="https://arxiv.org/abs/2609.32776">On the Behavioral Traits of LLM Agents</a>. It also evaluates Tencent’s <a href="https://arxiv.org/abs/2609.11042">122B T1 agent</a>.</li>
+          <li><strong>November 2026 impact snapshot.</strong> <strong>79K+ reported dataset downloads</strong> and <strong>43 citations</strong>. Benchmark results were shared three times by @elonmusk (<a href="https://x.com/elonmusk/status/2076909201524203973">July 14</a>, <a href="https://x.com/elonmusk/status/2077412964231991420">15</a>, <a href="https://x.com/elonmusk/status/2079430412837757338">21</a>), with <strong>12.8M combined post views</strong>, and covered by <a href="https://tldr.tech/ai/2026-07-14">TLDR AI</a>.</li>
+        </ul>
+      </div>
+      <div class="impact-block">
+        <h3 class="impact-title">Recursive Synthesis</h3>
+        <ul class="impact-list">
+          <li><strong>Independent training evaluation.</strong> In <a href="https://arxiv.org/html/2606.23321v2">TMax (Ai2 and University of Washington), Table 2</a>, Qwen3.5-9B trained on RST achieves <strong>63.4 ± 1.8</strong> on Terminal-Bench Lite, the highest mean among <strong>12 existing datasets</strong> evaluated under the same recipe. TMax’s newly proposed dataset scores 65.6 ± 2.0.</li>
+          <li><strong>Independent task-depth audit.</strong> <a href="https://arxiv.org/html/2611.01927v1">Is Your Long-Horizon Benchmark Really Deep?</a> finds RST has the deepest tasks among the audited synthetic datasets. The audit also finds that 79% of RST’s solved tasks finish within three dependency-aware turns, leaving room to increase task depth.</li>
+          <li><strong>Follow-on methods.</strong> <a href="https://arxiv.org/html/2610.14163">AutoEnvScaling</a> implements a prompt-and-environment-feedback baseline following RST and Environment Evolution. <a href="https://arxiv.org/html/2609.04148">Terminal-Universe</a> compares against RST-27B, and <a href="https://arxiv.org/html/2610.41479">EvoMCP</a> identifies RST’s verified-seed evolution as prior work that its approach builds on.</li>
+          <li><strong>Data reuse.</strong> Republished or adapted by <a href="https://huggingface.co/datasets/PrimeIntellect/Recursive-Task-Synthesis">Prime Intellect</a>, the <a href="https://huggingface.co/datasets/TMaxxx/agent-task-recursive-task-synthesis">TMax team</a>, <a href="https://huggingface.co/datasets/open-athena/recursive-task-synthesis-glm-5.3-rollouts">Open Athena</a>, and <a href="https://huggingface.co/datasets/laion/rts-1k-rootless-apptainer">LAION</a>.</li>
+          <li><strong>November 2026 download snapshot.</strong> The original <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">task</a> and <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">trajectory</a> datasets together reported <strong>23K+ downloads</strong>; LAION’s adapted subset separately reported <strong>44K+</strong>.</li>
+        </ul>
+      </div>
+      <p class="impact-note">Reach and download counts are November 2026 snapshots. Downloads reflect platform-reported activity, not unique users; original datasets and third-party copies are reported separately.</p>
+    </section>
+    <section aria-labelledby="news"><h2 id="news">News</h2>
+    <ul class="news-list">
+      <li class="news-item">
+        <span class="news-date">2026-11</span>
+        <span class="news-badge news-badge-benchmark">Impact</span>
+        <a href="https://arxiv.org/abs/2606.23321" target="_blank" rel="noopener noreferrer">Tmax</a> (Ai2 and UW) trained the same model on 12 existing terminal datasets: <strong>Recursive Synthesis</strong> data gave the highest mean Terminal-Bench Lite score among the 12 existing datasets.
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-11</span>
+        <span class="news-badge news-badge-benchmark">Impact</span>
+        A <a href="https://arxiv.org/abs/2611.01927" target="_blank" rel="noopener noreferrer">six-dataset audit</a> by researchers at Notre Dame, CMU, IBM Research, USC, Microsoft Research, and others found that Recursive Synthesis has the deepest tasks among the audited synthetic datasets.
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-10</span>
+        <span class="news-badge news-badge-release">arXiv 2026</span>
+        Released five papers on long-horizon terminal agents: <a href="https://arxiv.org/abs/2610.14146" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Long-Horizon-Terminal-Bench 2.0</a>, <a href="https://arxiv.org/abs/2610.02710" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Self-Supervised Scaling of Terminal Environments</a>, <a href="https://arxiv.org/abs/2610.02826" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Recursive Self-Rewrite</a>, <a href="https://arxiv.org/abs/2610.22192" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Terminal-RSI</a>, and <a href="https://arxiv.org/abs/2610.27435" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Harness Self-Evolution</a>.
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-09</span>
+        <span class="news-badge news-badge-release">arXiv 2026</span>
+        Released <a href="https://arxiv.org/abs/2609.11042" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">T1</a>, a 122B Mixture-of-Experts terminal agent trained with reinforcement learning that raises Terminal-Bench 2.1 from 43.8% to 64.0%.
+      </li>
+    </ul><details class="archive-list"><summary>Earlier news (9)</summary><ul class="news-list">
+      <li class="news-item">
+        <span class="news-date">2026-08</span>
+        <span class="news-badge news-badge-accept">EMNLP 2026</span>
+        <a href="https://openreview.net/forum?id=bCyT37aWP2" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Beyond Prompts: Discovering Jailbreak Motifs in Sparse Feature Space</a> was accepted to the <strong>Main Conference of EMNLP 2026</strong>.
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-08</span>
+        <span class="news-badge news-badge-release">arXiv 2026</span>
+        Released <a href="https://arxiv.org/abs/2608.05466" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Recursive Synthesis for Long-Horizon Terminal Tasks</a>, together with <strong>37,484</strong> verified terminal tasks and <strong>327,189</strong> agent trajectories. Ranked <strong class="news-highlight-red">#1 Paper of the Week</strong> on <a href="https://huggingface.co/papers/2608.05466" target="_blank" rel="noopener noreferrer">Hugging Face</a> (Aug 2–8).
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-07</span>
+        <span class="news-badge news-badge-release">arXiv 2026</span>
+        Released <a href="https://arxiv.org/abs/2607.18722" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Stale but Stable</a>, introducing staleness-adaptive trust regions for stabilizing asynchronous reinforcement learning.
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-07</span>
+        <span class="news-badge news-badge-release">arXiv 2026</span>
+        Released <a href="https://arxiv.org/abs/2607.13285" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Harness Handbook</a>, a behavior-centric framework for locating and editing distributed behavior in evolving agent harnesses.
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-07</span>
+        <span class="news-badge news-badge-benchmark">Benchmark</span>
+        Released <a href="https://arxiv.org/abs/2607.08964" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Long-Horizon-Terminal-Bench</a>, a benchmark of <strong>46</strong> tasks across nine categories for evaluating sustained terminal-agent work.
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-05</span>
+        <span class="news-badge news-badge-oral">ICML 2026 · Oral</span>
+        <a href="https://arxiv.org/abs/2602.10388" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Less is Enough</a> was accepted to <strong>ICML 2026</strong> as an <strong>Oral</strong> presentation .
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-05</span>
+        <span class="news-badge news-badge-career">Internship</span>
+        Joined <a href="https://www.tencent.com/en-us/" target="_blank" rel="noopener noreferrer"><strong>Tencent</strong></a> as an Agent Algorithm Intern, focusing on agent training optimization, data synthesis, trajectory analysis, and evaluation for long-horizon task-solving agents.
+      </li>
+      <li class="news-item">
+        <span class="news-date">2026-02</span>
+        <span class="news-badge news-badge-release">arXiv 2026</span>
+        <a href="https://arxiv.org/abs/2602.10388" target="_blank" rel="noopener noreferrer" class="news-arxiv-link">Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders</a> released on arXiv and ranked <strong class="news-highlight-red">#1 Paper of the Week</strong> on Hugging Face (Feb 16–22).
+      </li>
+      <li class="news-item">
+        <span class="news-date">2025-08</span>
+        <span class="news-badge news-badge-career">Milestone</span>
+        Joined the School of Computing at the <strong>University of Georgia</strong> as a Research Assistant.
+      </li>
+    </ul></details></section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+      <article class="experience-entry">
+        <h3>Agent Algorithm Intern · <a href="https://www.tencent.com/en-us/">Tencent America LLC</a></h3>
+        <p class="experience-meta">Hunyuan LLM Frontier · Bellevue, WA, US · May–Aug 2026</p>
+        <p>Contributed to LHTB and RST for long-horizon agent evaluation and training. PPO on synthesized environments improves Qwen3.5-27B on Terminal-Bench 2 from <strong>41.20% to 49.44%</strong> (+8.24 percentage points; published RST result). Follow-up research scales scientific task synthesis and verified trajectory rewriting.</p>
+      </article>
+      <article class="experience-entry">
+        <h3>Robotics Algorithm Intern · <a href="https://x2robot.com/">X Square Robot</a></h3>
+        <p class="experience-meta">Shenzhen, China · May–Jul 2025</p>
+        <p>Benchmarked four acceleration methods and applied model distillation to diffusion-based VLA policies for approximately <strong>2–3× faster inference</strong>. Built a tested PyTorch–ONNX–TensorRT deployment pipeline integrated into team testing and CI/CD.</p>
+      </article>
+      <details class="archive-list"><summary>Earlier experience</summary><ul class="honors-list">
+      <li>Algorithm Engineer Intern at <a href="https://www.gotion.com.cn/" target="_blank" rel="noopener noreferrer">Guoxuan High-Tech Co., Ltd</a> <span class="honors-date">Sep 2022 – Sep 2023</span></li>
+      <li>Quantitative Research Intern at <a href="https://dgzq.com.cn/dz-ow/pcfront/#/dz/indexMain" target="_blank" rel="noopener noreferrer">Dongguan Securities Co., Ltd</a> (Shanghai) <span class="honors-date">May 2022 – Aug 2022</span></li>
+      </ul></details>
+    </section>
+    <h2 id="honors">Selected Honors</h2>
 
     <p class="honors-sub-inline"><strong>Graduate studies.</strong> Received 6 scholarships.</p>
     <ul class="honors-list">
@@ -364,19 +389,11 @@
       <li>National Scholarship (Only 1 scholarship recipient is selected from 45 students) <span class="honors-date">Jun 2023</span></li>
     </ul>
 
-    <p class="honors-sub-inline"><strong>Undergraduate studies.</strong> Received 12 scholarships.</p>
+    <p class="honors-sub-inline"><strong>Undergraduate studies.</strong> Received 12 scholarships and 10 national-level competition awards.</p>
     <ul class="honors-list">
       <li>Outstanding Graduate of Liaoning Province <span class="honors-date">May 2022</span></li>
-      <li>Annual Personality Scholarship (Awarded annually to only 10 undergraduate students) <span class="honors-date">Dec 2021</span></li>
+      <li>School Annual Personality Scholarship (Awarded annually to only 10 undergraduate students) <span class="honors-date">Dec 2021</span></li>
       <li>National Scholarship (Only 1 recipient is selected from 155 students) <span class="honors-date">Dec 2020</span></li>
-    </ul>
-
-    <h3 class="honors-sub">Experience</h3>
-    <ul class="honors-list">
-      <li>Agent Algorithm Intern at <a href="https://www.tencent.com/en-us/" target="_blank" rel="noopener noreferrer">Tencent</a> <span class="honors-date">May 2026 – Aug 2026</span></li>
-      <li>Robotics Algorithm Intern at <a href="https://x2robot.com/" target="_blank" rel="noopener noreferrer">X Square Robot</a> <span class="honors-date">May 2025 – Jul 2025</span></li>
-      <li>Algorithm Engineer Intern at <a href="https://www.gotion.com.cn/" target="_blank" rel="noopener noreferrer">Guoxuan High-Tech Co., Ltd</a> <span class="honors-date">Sep 2022 – Sep 2023</span></li>
-      <li>Quantitative Research Intern at <a href="https://dgzq.com.cn/dz-ow/pcfront/#/dz/indexMain" target="_blank" rel="noopener noreferrer">Dongguan Securities Co., Ltd</a> (Shanghai) <span class="honors-date">May 2022 – Aug 2022</span></li>
     </ul>
 
     <h2 id="service">Service</h2>
@@ -385,19 +402,20 @@
     </p>
 
     <h2 id="coverage">Media Coverage</h2>
+    <details class="archive-list"><summary>Media coverage and community recognition</summary>
     <ul class="media-coverage-list">
       <li>Hugging Face: "<a href="https://huggingface.co/papers/2608.05466" target="_blank" rel="noopener noreferrer">Recursive Synthesis for Long-Horizon Terminal Tasks — #1 Paper of the Week (Aug 2–8)</a>"</li>
       <li>Hugging Face: "<a href="https://huggingface.co/papers/week/2026-W29" target="_blank" rel="noopener noreferrer">Harness Handbook — #1 Paper of the Week</a>"</li>
-      <li>Elon Musk on X: shared <a href="https://zli12321.github.io/LHTB/" target="_blank" rel="noopener noreferrer">Long-Horizon-Terminal-Bench</a> results three times, 12.8M combined views (<a href="https://x.com/elonmusk/status/2076909201524203973" target="_blank" rel="noopener noreferrer">July 14 post</a>; <a href="https://x.com/elonmusk/status/2077412964231991420" target="_blank" rel="noopener noreferrer">July 15 post</a>; <a href="https://x.com/elonmusk/status/2079430412837757338" target="_blank" rel="noopener noreferrer">July 21 post</a>).</li>
+      <li>Elon Musk on X: shared <a href="https://zli12321.github.io/LHTB/" target="_blank" rel="noopener noreferrer">Long-Horizon-Terminal-Bench</a> results three times, 12.8M combined post views in the November 2026 snapshot (<a href="https://x.com/elonmusk/status/2076909201524203973" target="_blank" rel="noopener noreferrer">July 14 post</a>; <a href="https://x.com/elonmusk/status/2077412964231991420" target="_blank" rel="noopener noreferrer">July 15 post</a>; <a href="https://x.com/elonmusk/status/2079430412837757338" target="_blank" rel="noopener noreferrer">July 21 post</a>).</li>
       <li>TLDR AI: "<a href="https://tldr.tech/ai/2026-07-14" target="_blank" rel="noopener noreferrer">Long-Horizon-Terminal-Bench</a>" (July 14, 2026)</li>
-      <li>AlphaSignal: "<a href="https://alphasignal.ai/news/when-to-gate-recursive-terminal-task-synthesis" target="_blank" rel="noopener noreferrer">When to Gate Recursive Terminal-task Synthesis</a>" (Sept 8, 2026)</li>
+      <li>AlphaSignal: "<a href="https://alphasignal.ai/deep-dive/when-to-gate-recursive-terminal-task-synthesis" target="_blank" rel="noopener noreferrer">When to Gate Recursive Terminal-task Synthesis</a>" (Sept 8, 2026)</li>
       <li>Hugging Face: "<a href="https://x.com/huggingface/status/2026011044812865932" target="_blank" rel="noopener noreferrer">Top AI Papers of The Week (Feb 16-22)</a>"</li>
       <li>Towards AI: "<a href="https://www.linkedin.com/pulse/tai-192-ai-enters-scientific-discovery-q0mje/" target="_blank" rel="noopener noreferrer">Top Papers of The Week</a>"</li>
       <li>PaperWeekly: "<a href="https://mp.weixin.qq.com/s/tk_cZIz-_ErJtyNhUpiS0g" target="_blank" rel="noopener noreferrer">还在盲目堆数据？用SAE特征空间指导合成，2K样本轻松追平300K SOTA</a>"</li>
-    </ul>
+    </ul></details>
 
     <footer>
-      <p>Site last updated in November 2026.</p>
+      <p>Site and resume updated December 8, 2026. Impact snapshot: November 2026.</p>
       <p>Designed and sourced code based on <a href="https://github.com/jonbarron/jonbarron_website" target="_blank" rel="noopener noreferrer">Jon Barron's website</a>.</p>
     </footer>
   </main>
