@@ -111,11 +111,6 @@ h1, h2, h3, nav, summary, .name, .links {
   border-bottom-color: #1772d0;
 }
 
-/* Anchor scroll offset so sticky nav doesn't clip headings */
-h2[id] {
-  scroll-margin-top: 72px;
-}
-
 a {
   color: #1772d0;
   text-decoration: none;
@@ -140,12 +135,15 @@ strong {
 /* Header block: text sets height, photo absolute on right */
 .header-block {
   position: relative;
-  padding-right: 288px;
   margin-bottom: 0;
 }
 
-.header-info {
-  padding-top: 0;
+@media (min-width: 641px) {
+  .header-intro {
+    min-height: 205px;
+    padding-right: 288px;
+    margin-bottom: 12px;
+  }
 }
 
 .header-info .name {
@@ -163,6 +161,19 @@ strong {
 
 .header-info p:last-of-type {
   margin-bottom: 0;
+}
+
+.header-info .availability {
+  border-left: 3px solid #1772d0;
+  padding-left: 12px;
+  margin: 14px 0;
+}
+
+.header-info .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 14px;
 }
 
 .header-photo {
@@ -492,12 +503,6 @@ a.news-arxiv-link:hover {
   margin-bottom: 2px;
 }
 
-.container > p.impact-note {
-  margin: -4px 0 0 0;
-  font-size: 12.5px;
-  color: #888;
-}
-
 /* Media Coverage (last section): Source: "Title" with Title as link */
 .media-coverage-list {
   list-style: none;
@@ -613,9 +618,7 @@ table.papers tr:last-child td {
     padding: 20px 12px 40px;
   }
 
-  .header-block {
-    padding-right: 0;
-  }
+  .header-intro { margin-bottom: 10px; }
 
   .header-photo {
     position: static;
@@ -643,19 +646,13 @@ table.papers tr:last-child td {
   .section-nav {
     margin: 20px -12px 0 -12px;
     padding: 8px 12px;
-    gap: 14px;
+    gap: 0 16px;
     font-size: 13px;
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    -webkit-overflow-scrolling: touch;
+    justify-content: center;
   }
 
   .section-nav a {
     white-space: nowrap;
-  }
-
-  h2[id] {
-    scroll-margin-top: 60px;
   }
 
   table.papers td.paper-image {
@@ -713,13 +710,12 @@ table.papers tr:last-child td {
 .experience-entry { margin: 0 0 20px; }
 .experience-entry h3 { font-size: 15px; margin: 0 0 3px; }
 .experience-entry p { margin: 4px 0; font-size: 14px; }
-.impact-note { color: #666; font-size: 12px; line-height: 1.6; }
-h2[id], .impact-title[id] { scroll-margin-top: 75px; }
+h2[id], .impact-title[id], .research-highlights article[id] { scroll-margin-top: 75px; }
 @media (max-width: 640px) {
   .header-block { min-height: 0; }
   .header-photo img { width: 180px; height: auto; }
   .research-highlights { gap: 16px; }
-  h2[id], .impact-title[id] { scroll-margin-top: 62px; }
+  h2[id], .impact-title[id], .research-highlights article[id] { scroll-margin-top: 94px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }

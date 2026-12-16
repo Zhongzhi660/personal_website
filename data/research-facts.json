@@ -26,6 +26,7 @@
     "tasks": 37484,
     "trajectories": 327189,
     "rounds": 15,
+    "seed_tasks": 639,
     "generation_api_cost_usd_per_accepted_task": 0.05,
     "ppo_model": "Qwen3.5-27B",
     "ppo_benchmark": "Terminal-Bench 2",
@@ -39,9 +40,9 @@
     "impact_source": "User-provided RST impact slide, 微信图片_20261124171125_500_2.png",
     "depth_audit": "https://arxiv.org/html/2611.01927v1"
   },
-  "less_is_enough": {"role": "Co-first author, listed first", "title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders", "venue": "ICML 2026 Oral", "examples": 2000, "comparison_examples": 300000, "source": "https://arxiv.org/abs/2602.10388"},
-  "swr": {"role": "Co-first author, listed first", "tasks": 3000, "workflows": 500, "domains": 6, "source": "https://arxiv.org/html/2610.02710v2"},
-  "rsr": {"role": "Core contributor", "source": "https://arxiv.org/html/2610.02826v1"},
+  "less_is_enough": {"role": "Co-first author, listed first", "title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders", "venue": "ICML 2026 Oral", "examples": 2000, "comparison_examples": 300000, "comparison_metric": "AlpacaEval 2.0 win rate", "source": "https://arxiv.org/abs/2602.10388"},
+  "swr": {"role": "Co-first author, listed first", "tasks": 3000, "workflows": 500, "domains": 6, "training_trajectories": 3000, "model": "Qwen3.8-27B", "metric": "Mean Terminal-Bench 2 score over three seeds", "baseline_percent": 47.94, "result_percent": 53.56, "source": "https://arxiv.org/html/2610.02710v2"},
+  "rsr": {"role": "Core contributor", "source_trajectories": 2001, "verified_rewrites": 11094, "model": "Qwen3.8-27B", "metric": "Terminal-Bench 2 pass@3", "baseline_percent": 57.0, "result_percent": 74.2, "source": "https://arxiv.org/html/2610.02826v1"},
   "terminal_rsi": {"role": "Fourth author", "paper": "https://arxiv.org/abs/2610.22192v3"},
   "rsi_exam": {"role": "Co-author", "paper": "https://arxiv.org/abs/2612.12838", "tasks": 80, "domains": 6, "public_tasks": 35, "private_tasks": 45},
   "honors": {

@@ -2,7 +2,7 @@
 
 Ph.D. student in the [School of Computing](https://computing.uga.edu/) at the University of Georgia, advised by [Dr. Ninghao Liu](https://ninghaohello.github.io/). M.Eng. in Aerospace Science and Technology, Fudan University.
 
-Research on how better training data can make language models and AI agents more capable and efficient, and how to evaluate agents on complex, multi-step tasks.
+I study how training data and reinforcement learning help AI agents solve complex tasks. I build terminal environments, generate and verify training examples, and measure how well agents apply what they learn to new problems.
 
 **Website:** [zhongzhi660.github.io/personal_website](https://zhongzhi660.github.io/personal_website/)
 
