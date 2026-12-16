@@ -33,7 +33,24 @@ body {
   background: #fff;
   margin: 0;
   padding: 40px 20px 60px;
-  text-align: left;
+  text-align: justify;
+  text-align-last: start;
+  text-justify: inter-word;
+}
+
+p, li, td {
+  text-align: justify;
+  text-wrap: pretty;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 10 4 4;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, nav, summary, .name, .links {
+  text-align: start;
+  -webkit-hyphens: manual;
+  hyphens: manual;
 }
 
 /* Accessibility: skip link (visible when focused) */
