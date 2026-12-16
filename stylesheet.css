@@ -722,5 +722,47 @@ h2[id], .impact-title[id], .research-highlights article[id] { scroll-margin-top:
 }
 
 .research-highlights p + p { margin-top: 5px; }
+.research-highlights .resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 8px;
+  font-weight: 700;
+  font-size: 13px;
+}
+.experiment {
+  margin: 7px 0;
+  font-size: 14px;
+}
+.experiment summary {
+  cursor: pointer;
+  color: #245a8b;
+  font-weight: 700;
+}
+.experiment table, .comparison {
+  width: 100%;
+  margin: 8px 0 14px;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+:is(.experiment, .comparison) caption {
+  text-align: left;
+  color: #555;
+  font-size: 13px;
+  padding-bottom: 6px;
+}
+:is(.experiment, .comparison) :is(th, td) {
+  padding: 5px 10px;
+  text-align: right;
+  border-bottom: 1px solid #dce3ea;
+  line-height: 1.4;
+}
+:is(.experiment, .comparison) thead { background: #f2f6fa; }
+:is(.experiment, .comparison) th:first-child { text-align: left; }
+:is(.experiment, .comparison) tbody th { font-weight: 400; }
+@media (max-width: 500px) {
+  :is(.experiment, .comparison) :is(th, td) { font-size: 13px; padding: 6px 4px; }
+}
 .name, h2, h3, .research-highlights h3 a, .papertitle a, .experience-entry h3 a { color: #000; }
 h3 a:hover, .papertitle a:hover { text-decoration: underline; }
