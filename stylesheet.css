@@ -512,51 +512,23 @@ a.news-arxiv-link:hover {
 }
 
 /* Honors & Experience */
-.honors-sub,
-.honors-sub-inline {
-  font-size: 16px;
-  font-weight: 700;
-  margin: 20px 0 6px 0;
-  padding: 0;
-  color: #1a1a1a;
-  text-align: left;
-}
-
-.honors-sub-inline {
-  font-weight: 400;
-}
-
-.honors-sub-inline strong {
-  font-weight: 700;
-}
-
-.honors-meta {
-  margin: 0 0 6px 0 !important;
-  font-size: 14px;
-  color: #666;
-}
-
-.honors-list {
-  margin: 0 0 16px 0;
-  padding-left: 0;
+.awards, .honors-list {
+  margin: 0 0 16px;
   list-style: none;
+  padding: 0;
   font-size: 15px;
-  line-height: 1.6;
-  color: #444;
+  line-height: 1.5;
 }
-
-.honors-list li {
+.awards li {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  column-gap: 16px;
-  margin-bottom: 6px;
+  gap: 16px;
+  margin-bottom: 11px;
 }
-
-.honors-date {
-  margin-left: 0;
-  color: #666;
-  font-size: 14px;
-}
+.awards small { display: block; color: #555; font-size: 14px; }
+.awards time, .honors-date { color: #555; font-variant-numeric: tabular-nums; }
+.honors-list li { margin-bottom: 6px; }
+.honors-date { font-size: 14px; }
 
 /* Footer */
 footer {
@@ -725,13 +697,17 @@ table.papers tr:last-child td {
 .experience-entry h3 { font-size: 15px; margin: 0 0 3px; }
 .experience-entry p { margin: 4px 0; font-size: 14px; }
 .impact-note { color: #666; font-size: 12px; line-height: 1.6; }
-h2[id] { scroll-margin-top: 75px; }
+h2[id], .impact-title[id] { scroll-margin-top: 75px; }
 @media (max-width: 640px) {
   .header-block { min-height: 0; }
   .header-photo img { width: 180px; height: auto; }
   .research-highlights { gap: 16px; }
-  h2[id] { scroll-margin-top: 62px; }
+  h2[id], .impact-title[id] { scroll-margin-top: 62px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.research-highlights p + p { margin-top: 5px; }
+.name, h2, h3, .research-highlights h3 a, .papertitle a, .experience-entry h3 a { color: #000; }
+h3 a:hover, .papertitle a:hover { text-decoration: underline; }

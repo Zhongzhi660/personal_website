@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-16",
   "education": {"fudan_degree": "M.Eng. in Aerospace Science and Technology", "graduate_national_scholarship": "2023-06"},
   "scholar": {"citations": 735, "h_index": 14, "i10_index": 16, "snapshot": "2026-10", "source": "Latest user-provided Resume_UGA_Zhongzhi Li.pdf"},
   "lhtb": {
@@ -10,6 +10,8 @@
     "personal_lhtb2_added_task_contributions": 12,
     "lhtb2_added_tasks": 31,
     "published_models": 17,
+    "top_model": {"name": "Grok 4.5", "mean_reward": 0.51, "perfect_reward_pass_at_1_percent": 19.6, "source": "https://arxiv.org/html/2607.08964v3"},
+    "external_use": {"study": "StateHarness", "lhtb_tasks": 5, "source": "https://arxiv.org/html/2610.17616v1"},
     "reported_downloads_min": 79000,
     "citations": 43,
     "combined_post_views": 12800000,
@@ -40,6 +42,14 @@
   "less_is_enough": {"role": "Co-first author, listed first", "title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders", "venue": "ICML 2026 Oral", "examples": 2000, "comparison_examples": 300000, "source": "https://arxiv.org/abs/2602.10388"},
   "swr": {"role": "Co-first author, listed first", "tasks": 3000, "workflows": 500, "domains": 6, "source": "https://arxiv.org/html/2610.02710v2"},
   "rsr": {"role": "Core contributor", "source": "https://arxiv.org/html/2610.02826v1"},
+  "terminal_rsi": {"role": "Fourth author", "paper": "https://arxiv.org/abs/2610.22192v3"},
+  "rsi_exam": {"role": "Co-author", "paper": "https://arxiv.org/abs/2612.12838", "tasks": 80, "domains": 6, "public_tasks": 35, "private_tasks": 45},
+  "honors": {
+    "source": "User-supplied December 8 resume and original LaTeX source. Counts refer to the relevant student groups, not national rates.",
+    "qingyun_annual_graduate_recipients": 10,
+    "graduate_national_scholarship": {"year": 2023, "recipients": 1, "cohort": 45},
+    "undergraduate_national_scholarship": {"year": 2020, "recipients": 1, "cohort": 155}
+  },
   "service": {"review_rounds": 48, "venues": 14},
   "notes": [
     "Download counts are historical platform-reported snapshots, not unique users or established lifetime totals. The exact rolling window is not visible in the supplied slides.",

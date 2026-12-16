@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 276" font-family="Helvetica, Arial, sans-serif">
+  <title>RSI-Exam 1.0 research tasks</title>
+  <rect width="488" height="276" fill="#f7f9fc"/>
+  <g transform="translate(32 42)">
+    <text y="0" font-size="25" font-weight="700" fill="#17283e">RSI-Exam 1.0</text>
+    <text y="38" font-size="20" fill="#43556d">80 research tasks across 6 domains</text>
+    <rect y="70" width="184" height="42" rx="4" fill="#285983"/>
+    <rect x="188" y="70" width="236" height="42" rx="4" fill="#cfdfed"/>
+    <g font-size="20" font-weight="600" text-anchor="middle">
+      <text x="92" y="98" fill="white">35 public</text><text x="306" y="98" fill="#17283e">45 private</text>
+    </g>
+    <path d="M0 144H424" stroke="#c4d2df" stroke-width="2"/>
+    <text y="184" font-size="20" fill="#253b55">Visible inputs → Revision → Hidden tests</text>
+  </g>
+</svg>
