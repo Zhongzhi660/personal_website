@@ -55,7 +55,12 @@
       4,
       6
     ],
-    "scholar_citations_dec_16": 49
+    "scholar_citations_dec_16": 49,
+    "passed_runs": 50,
+    "pass_threshold": "reward >= 0.95",
+    "minimal_progress_runs": 241,
+    "near_misses_within_partial_runs": 90,
+    "near_miss_threshold": "0.75 <= reward < 0.95"
   },
   "rst": {
     "role": "Co-first author, listed first",
@@ -93,7 +98,25 @@
       "solution_first_recursive": 74.1
     },
     "collection": "https://huggingface.co/collections/Zhongzhi1228/recursive-synthesis-for-long-horizon-terminal-tasks",
-    "scholar_citations_dec_16": 34
+    "scholar_citations_dec_16": 34,
+    "ppo_evaluation": {
+      "source": "https://arxiv.org/html/2608.05466v4#S5.T6",
+      "evaluation_runs": 3,
+      "base_then_ppo_percent": {
+        "Terminal-Bench 2": [
+          41.2,
+          49.44
+        ],
+        "Terminal-Bench Hard": [
+          22.67,
+          32.0
+        ],
+        "LHTB": [
+          18.1,
+          22.07
+        ]
+      }
+    }
   },
   "less_is_enough": {
     "role": "Co-first author, listed first",
@@ -102,25 +125,46 @@
     "examples": 2000,
     "comparison_examples": 300000,
     "comparison_metric": "AlpacaEval 2.0 win rate",
-    "source": "https://arxiv.org/abs/2602.10388"
+    "source": "https://arxiv.org/abs/2602.10388",
+    "figure": "https://arxiv.org/html/2602.10388#S0.F1"
   },
   "swr": {
     "role": "Co-first author, listed first",
     "tasks": 3000,
     "workflows": 500,
     "domains": 6,
-    "training_trajectories": 3000,
     "model": "Qwen3.8-27B",
-    "metric": "Mean Terminal-Bench 2 score over three seeds",
+    "metric": "Mean Terminal-Bench 2 pass@1 across three seeds",
     "baseline_percent": 47.94,
     "result_percent": 53.56,
     "source": "https://arxiv.org/html/2610.02710v2",
     "controlled_comparison": {
-      "source": "https://arxiv.org/html/2610.02710v2#S4.SS5.SSS0.Px3",
+      "source": "https://arxiv.org/html/2610.02710v2#A5.T10",
       "controls": "Same teacher, student, interaction protocol, rollout limits, training configuration and assistant-loss token budget",
       "verified_swr_percent": 53.56,
       "tmax_15k_percent": 49.06,
-      "failed_swr_percent": 46.82
+      "failed_swr_percent": 46.82,
+      "assistant_loss_tokens_millions": 88.48
+    },
+    "sampled_training_entries": 3000,
+    "unique_verified_trajectories": 1422,
+    "sampling": "With replacement",
+    "trajectory_diversity": {
+      "source": "https://arxiv.org/html/2610.02710v2#A5.T11",
+      "assistant_loss_tokens_millions": 88.48,
+      "unique_trajectories_to_mean_tb2_pass_at_1_percent": {
+        "250": 48.31,
+        "500": 49.06,
+        "838": 50.56,
+        "1422": 53.56
+      }
+    },
+    "without_output_comparison": {
+      "source": "https://arxiv.org/html/2610.02710v2#A8.T20",
+      "accepted_tasks": 3348,
+      "invalid_percent": 8.0,
+      "tb2_pass_at_1_percent": 48.31,
+      "matched_training_token_budget": false
     }
   },
   "rsr": {
