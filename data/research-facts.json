@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "education": {
     "fudan_degree": "M.Eng. in Aerospace Science and Technology",
     "graduate_national_scholarship": "2023-06"
@@ -129,6 +129,30 @@
   "terminal_rsi": {
     "role": "Fourth author",
     "paper": "https://arxiv.org/abs/2610.22192v3"
+  },
+  "train4merge": {
+    "title": "Train4Merge: RL or SFT—Which Yields Better Teachers for OPD-Based Model Merging?",
+    "authors": [
+      "Jingyuan Huang",
+      "Zuming Huang",
+      "Yucheng Shi",
+      "Zhongzhi Li",
+      "Xiaoming Zhai",
+      "Wei Chu",
+      "Ninghao Liu"
+    ],
+    "role": "Fourth author",
+    "venue": "ICLR 2027",
+    "status": "Accepted",
+    "acceptance_source": "Author confirmation, December 17, 2026",
+    "paper": "https://arxiv.org/abs/2609.32303",
+    "source": "https://arxiv.org/html/2609.32303v3",
+    "mobileworld_success_percent": {
+      "sft_teacher": 22.79,
+      "rl_teacher": 23.36,
+      "best_sft_guided_student": 19.94,
+      "best_rl_guided_student": 24.22
+    }
   },
   "rsi_exam": {
     "role": "Co-author",

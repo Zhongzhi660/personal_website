@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="488" height="276" viewBox="0 0 244 138" role="img" aria-labelledby="title desc">
+  <title id="title">MobileWorld task success</title>
+  <desc id="desc">SFT and RL teachers achieved 22.79% and 23.36% success. The best students distilled from each reached 19.94% and 24.22%.</desc>
+  <rect width="244" height="138" fill="#f8fafc"/>
+  <g font-family="Arial, sans-serif" font-size="10.5" fill="#27374b">
+    <text x="12" y="18" font-weight="bold" font-size="12">MobileWorld task success</text>
+    <rect x="12" y="28" width="8" height="8" rx="1" fill="#869bb4"/>
+    <text x="25" y="36">SFT teacher</text>
+    <rect x="123" y="28" width="8" height="8" rx="1" fill="#087e80"/>
+    <text x="136" y="36">RL teacher</text>
+    <path d="M12 45H232" stroke="#dce3ea"/>
+    <text x="12" y="71">Teacher</text>
+    <text x="12" y="113">Student</text>
+    <g fill="#869bb4">
+      <rect x="61" y="53" width="113.95" height="11" rx="1.5"/>
+      <rect x="61" y="95" width="99.7" height="11" rx="1.5"/>
+    </g>
+    <g fill="#087e80">
+      <rect x="61" y="68" width="116.8" height="11" rx="1.5"/>
+      <rect x="61" y="110" width="121.1" height="11" rx="1.5"/>
+    </g>
+    <g text-anchor="end" font-weight="bold">
+      <text x="232" y="62">22.79%</text>
+      <text x="232" y="77" fill="#06696b">23.36%</text>
+      <text x="232" y="104">19.94%</text>
+      <text x="232" y="119" fill="#06696b">24.22%</text>
+    </g>
+  </g>
+</svg>

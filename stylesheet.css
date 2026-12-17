@@ -326,7 +326,7 @@ table.papers tr:hover .paper-image img {
   white-space: nowrap;
 }
 
-.venue-emnlp {
+.venue-iclr, .venue-emnlp {
   background: #e6f0fe;
   color: #1450a3;
   border: 1px solid #c5daf5;
@@ -710,12 +710,12 @@ table.papers tr:last-child td {
 .experience-entry { margin: 0 0 20px; }
 .experience-entry h3 { font-size: 15px; margin: 0 0 3px; }
 .experience-entry p { margin: 4px 0; font-size: 14px; }
-h2[id], .impact-title[id], .research-highlights article[id] { scroll-margin-top: 75px; }
+h2[id], #train4merge, .impact-title[id], .research-highlights article[id] { scroll-margin-top: 75px; }
 @media (max-width: 640px) {
   .header-block { min-height: 0; }
   .header-photo img { width: 180px; height: auto; }
   .research-highlights { gap: 16px; }
-  h2[id], .impact-title[id], .research-highlights article[id] { scroll-margin-top: 94px; }
+  h2[id], #train4merge, .impact-title[id], .research-highlights article[id] { scroll-margin-top: 94px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }

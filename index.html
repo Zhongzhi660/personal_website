@@ -195,6 +195,18 @@
           <p>We test feature-guided data synthesis on instruction following, toxicity detection, reward modeling and behavior steering.</p>
         </td>
       </tr>
+      <tr id="train4merge">
+        <td class="paper-image">
+          <img src="images/paper_train4merge.svg" alt="MobileWorld success rates for SFT and RL teachers were 22.79% and 23.36%. Their best students scored 19.94% and 24.22%, respectively." loading="lazy" decoding="async">
+        </td>
+        <td class="paper-text">
+          <span class="paper-venue venue-iclr">ICLR 2027</span>
+          <p class="papertitle"><a href="https://arxiv.org/abs/2609.32303">Train4Merge: RL or SFT—Which Yields Better Teachers for OPD-Based Model Merging?</a></p>
+          <p>Jingyuan Huang, Zuming Huang, Yucheng Shi, <strong>Zhongzhi Li</strong>, Xiaoming Zhai, Wei Chu, Ninghao Liu.</p>
+          <p><a href="https://arxiv.org/abs/2609.32303">arXiv</a> / <a href="https://arxiv.org/html/2609.32303v3">full text</a></p>
+          <p>On MobileWorld, teachers trained with reinforcement learning and supervised fine-tuning had similar success rates. After on-policy distillation, their best students scored <strong>24.22% and 19.94%</strong>, respectively.</p>
+        </td>
+      </tr>
       <tr>
         <td class="paper-image">
           <img src="images/paper_swr.png" alt="Per-domain success of frontier models on software-in-the-loop reconstruction tasks" loading="lazy" decoding="async">
@@ -233,18 +245,6 @@
       </tr>
       <tr>
         <td class="paper-image">
-          <img src="images/paper_rsi_exam.svg" alt="RSI-Exam evaluates 80 research tasks across six domains, with 35 public and 45 private tasks" loading="lazy" decoding="async">
-        </td>
-        <td class="paper-text">
-          <span class="paper-venue venue-benchmark">Benchmark · arXiv 2026</span>
-          <p class="papertitle"><a href="https://arxiv.org/abs/2612.12838">RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research</a></p>
-          <p>Xinyu Ye, Kaiwen Xiong, Haoqin Tu, …, <strong>Zhongzhi Li</strong>, …, Huaxiu Yao.</p>
-          <p><a href="https://arxiv.org/abs/2612.12838">arXiv</a> / <a href="https://arxiv.org/html/2612.12838v1">full text</a></p>
-          <p>Across 80 research tasks in six domains, agents revise a working method and test it on visible inputs. A separate verifier checks whether the improvements hold on unseen inputs.</p>
-        </td>
-      </tr>
-      <tr>
-        <td class="paper-image">
           <img src="images/paper_jailbreak_motifs.jpg" alt="Four-stage pipeline for discovering jailbreak motifs via SAE features, NMF motifs, motif-guided data synthesis, and DPO training" loading="lazy" decoding="async">
         </td>
         <td class="paper-text">
@@ -256,7 +256,19 @@
         </td>
       </tr>
     </table>
-    <details class="archive-list"><summary>More publications (6)</summary><table class="papers" role="presentation">
+    <details class="archive-list"><summary>More publications (7)</summary><table class="papers" role="presentation">
+      <tr>
+        <td class="paper-image">
+          <img src="images/paper_rsi_exam.svg" alt="RSI-Exam evaluates 80 research tasks across six domains, with 35 public and 45 private tasks" loading="lazy" decoding="async">
+        </td>
+        <td class="paper-text">
+          <span class="paper-venue venue-benchmark">Benchmark · arXiv 2026</span>
+          <p class="papertitle"><a href="https://arxiv.org/abs/2612.12838">RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research</a></p>
+          <p>Xinyu Ye, Kaiwen Xiong, Haoqin Tu, …, <strong>Zhongzhi Li</strong>, …, Huaxiu Yao.</p>
+          <p><a href="https://arxiv.org/abs/2612.12838">arXiv</a> / <a href="https://arxiv.org/html/2612.12838v1">full text</a></p>
+          <p>Across 80 research tasks in six domains, agents revise a working method and test it on visible inputs. A separate verifier checks whether the improvements hold on unseen inputs.</p>
+        </td>
+      </tr>
       <tr>
         <td class="paper-image">
           <img src="images/paper_harness_self_evolution.png" alt="RiseHarness workflow for recording runs, finding common problems, designing and testing harness improvements" loading="lazy" decoding="async">
@@ -357,6 +369,11 @@
     <section aria-labelledby="news"><h2 id="news">News</h2>
     <ul class="news-list">
       <li class="news-item">
+        <span class="news-date">2026-12</span>
+        <span class="news-badge news-badge-accept">ICLR 2027</span>
+        Our paper <a href="#train4merge">Train4Merge</a> on how teacher training affects model merging was accepted at <strong>ICLR 2027</strong>.
+      </li>
+      <li class="news-item">
         <span class="news-date">2026-11</span>
         <span class="news-badge news-badge-benchmark">Impact</span>
         <a href="https://arxiv.org/abs/2606.23321" target="_blank" rel="noopener noreferrer">TMax</a> (Ai2 and UW) trained the same model on 12 existing terminal datasets: <strong>Recursive Synthesis</strong> data gave the highest mean Terminal-Bench Lite score among the 12 existing datasets.
@@ -452,7 +469,7 @@
     </ul></details>
 
     <footer>
-      <p>Site and resume updated December 16, 2026.</p>
+      <p>Site and resume updated December 17, 2026.</p>
       <p>Designed and sourced code based on <a href="https://github.com/jonbarron/jonbarron_website" target="_blank" rel="noopener noreferrer">Jon Barron's website</a>.</p>
     </footer>
   </main>
