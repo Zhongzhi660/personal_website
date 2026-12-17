@@ -1,6 +1,6 @@
 # Zhongzhi Li (李忠智)
 
-Ph.D. student in the [School of Computing](https://computing.uga.edu/) at the University of Georgia, advised by [Dr. Ninghao Liu](https://ninghaohello.github.io/). M.Eng. in Aerospace Science and Technology, Fudan University.
+Ph.D. student in the [School of Computing](https://computing.uga.edu/) at the University of Georgia, advised by [Dr. Ninghao Liu](https://ninghaohello.github.io/). I earned my M.Eng. in Aerospace Science and Technology from Fudan University’s [College of Intelligent Robotics and Advanced Manufacturing](https://ciram.fudan.edu.cn/) in 2025.
 
 I study how training data and reinforcement learning help AI agents solve complex tasks. I build terminal environments, generate and verify training examples, and measure how well agents apply what they learn to new problems.
 

@@ -2,7 +2,14 @@
   "updated": "2026-12-17",
   "education": {
     "fudan_degree": "M.Eng. in Aerospace Science and Technology",
-    "graduate_national_scholarship": "2023-06"
+    "graduate_national_scholarship": "2023-06",
+    "fudan_college": "College of Intelligent Robotics and Advanced Manufacturing",
+    "fudan_college_zh": "智能机器人与先进制造创新学院",
+    "fudan_graduation": "2025-06",
+    "fudan_college_sources": [
+      "https://ciram.fudan.edu.cn/63/9d/c48841a746397/page.htm",
+      "https://hr.fudan.edu.cn/b6/ae/c4825a767662/page.htm"
+    ]
   },
   "scholar": {
     "citations": 785,
