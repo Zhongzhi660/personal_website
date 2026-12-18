@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zhongzhi Li studies how to identify and synthesize training data for long-horizon agents, AI for Science, and robotics. Seeking a Summer 2027 research internship.">
+  <meta name="description" content="Zhongzhi Li studies how to identify and synthesize training data for long-horizon agents and AI for Science. Seeking a Summer 2027 research internship.">
   <meta name="author" content="Zhongzhi Li">
   <meta name="theme-color" content="#1772d0">
   <link rel="canonical" href="https://zhongzhi660.github.io/personal_website/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Zhongzhi Li (李忠智)">
-  <meta property="og:description" content="Zhongzhi Li studies how to identify and synthesize training data for long-horizon agents, AI for Science, and robotics. Seeking a Summer 2027 research internship.">
+  <meta property="og:description" content="Zhongzhi Li studies how to identify and synthesize training data for long-horizon agents and AI for Science. Seeking a Summer 2027 research internship.">
   <meta property="og:url" content="https://zhongzhi660.github.io/personal_website/">
   <meta property="og:image" content="https://zhongzhi660.github.io/personal_website/images/og_card.jpg">
   <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@Zhongzhi4402952">
   <meta name="twitter:title" content="Zhongzhi Li (李忠智)">
-  <meta name="twitter:description" content="Zhongzhi Li studies how to identify and synthesize training data for long-horizon agents, AI for Science, and robotics. Seeking a Summer 2027 research internship.">
+  <meta name="twitter:description" content="Zhongzhi Li studies how to identify and synthesize training data for long-horizon agents and AI for Science. Seeking a Summer 2027 research internship.">
   <meta name="twitter:image" content="https://zhongzhi660.github.io/personal_website/images/og_card.jpg">
   <title>Zhongzhi Li (李忠智) · AI Agents &amp; Training Data</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,7 +74,7 @@
         <div class="header-intro">
           <h1 class="name">Zhongzhi Li (<span lang="zh-Hans">李忠智</span>)</h1>
           <p>I’m a Ph.D. student in <a href="https://computing.uga.edu/">Computer Science</a> at the University of Georgia, advised by <a href="https://ninghaohello.github.io/">Dr. Ninghao Liu</a>. I expect to graduate in May 2028.</p>
-          <p>I believe that <strong>data is the foundation of machine intelligence</strong>. Progress in long-horizon agents, AI for Science, and robotics is often limited by the lack of high-quality training data. I study how to identify and synthesize the data that matters most for each task.</p>
+          <p>I believe that <strong>data is the foundation of AI</strong>. Progress in long-horizon agents and AI for Science is often limited by the lack of high-quality training data. I study how to identify and synthesize the data that matters most for each task.</p>
           <p>At <a href="#experience">Tencent America</a>, I built environments that test agents’ solutions on hidden inputs. I also co-developed <a href="#rst">RST</a> and designed 30 of the 46 original <a href="#lhtb">LHTB</a> tasks.</p>
         </div>
         <p>In 2025, I earned my M.Eng. in Aerospace Science and Technology from <a href="https://ciram.fudan.edu.cn/" title="复旦大学智能机器人与先进制造创新学院">Fudan University’s College of Intelligent Robotics and Advanced Manufacturing</a>.</p>
@@ -182,8 +182,8 @@
         <p class="experience-meta">Hunyuan LLM Frontier · Bellevue, WA, US · May–Aug 2026</p>
         <ul class="internship-work">
           <li>To evaluate long-horizon agents, we built <strong><a href="#lhtb">Long-Horizon-Terminal-Bench (LHTB)</a></strong>, which scores each subtask to measure partial progress. I designed and implemented 30 of the 46 original tasks.</li>
-          <li>To generate training data for terminal agents, I co-developed <strong><a href="#rst">Recursive Synthetic Terminal Tasks (RST)</a></strong>. It creates harder tasks by extending working solutions and writing matching instructions and tests. I used these tasks to train agents with reinforcement learning.</li>
-          <li>To extend agent training from software engineering to scientific computing, we introduced <strong><a href="https://arxiv.org/abs/2610.02710">Software Workflows Reconstruction (SWR)</a></strong>. We turned 500 workflows across six domains into 3,000 tasks. I built environments that check whether agents’ programs reproduce the original software’s outputs on unseen inputs.</li>
+          <li>Publicly released <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">37,484 verified, executable terminal tasks</a></strong> and <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">327,189 agent trajectories</a></strong> generated across 15 rounds of recursive synthesis.</li>
+          <li>To extend agent training beyond software engineering, we introduced <strong><a href="https://arxiv.org/abs/2610.02710">Software Workflows Reconstruction (SWR)</a></strong>, turning 500 workflows across six domains into <strong>3,000 scientific computing tasks</strong>.</li>
         </ul>
         <details class="experiment">
           <summary>How did the choice of SWR training data affect agent performance?</summary>
