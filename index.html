@@ -431,6 +431,7 @@
 
     <section aria-labelledby="honors">
     <h2 id="honors">Honors &amp; Awards</h2>
+    <p>Received <strong>10 scholarships during undergraduate studies</strong> and <strong>8 during graduate studies</strong>.</p>
     <ul class="awards">
       <li><div><strong>Outstanding Graduate of Shanghai</strong></div><time>2025</time></li>
       <li><div><strong>Qingyun Scholarship</strong>, Fudan University<small>One of 10 graduate recipients selected annually.</small></div><time>2024</time></li>
@@ -445,7 +446,11 @@
       <article class="experience-entry">
         <h3>Robotics Algorithm Intern · <a href="https://x2robot.com/">X Square Robot</a></h3>
         <p class="experience-meta">Shenzhen, China · May–Jul 2025</p>
-        <p>Benchmarked four acceleration methods and applied model distillation to diffusion-based VLA policies for approximately <strong>2–3× faster inference</strong>. Built a tested PyTorch–ONNX–TensorRT deployment pipeline integrated into team testing and CI/CD.</p>
+        <ul class="internship-work">
+          <li>To reduce denoising latency in diffusion-based vision-language-action (VLA) policies, benchmarked four acceleration methods and applied distillation, achieving <strong>2–3× faster inference</strong>.</li>
+          <li>Built a PyTorch–ONNX–TensorRT pipeline with per-module tests, verifying numerical parity against PyTorch under fixed sampling randomness.</li>
+          <li>Delivered a deployment image, conversion scripts, and documentation, integrated into team testing and CI/CD.</li>
+        </ul>
       </article>
       <details class="archive-list"><summary>Earlier experience</summary><ul class="honors-list">
       <li>Algorithm Engineer Intern at <a href="https://www.gotion.com.cn/" target="_blank" rel="noopener noreferrer">Guoxuan High-Tech Co., Ltd</a> <span class="honors-date">Sep 2022 – Sep 2023</span></li>
@@ -454,14 +459,16 @@
     </section>
 
     <section aria-labelledby="skills">
-      <h2 id="skills">Technical Skills</h2>
+      <h2 id="skills">Technical Skills &amp; Insights</h2>
       <article class="experience-entry">
         <h3>Agent evaluation</h3>
-        <p>Construct long-horizon tasks and hidden tests, measure subtask completion, and analyze timeouts and execution failures using agent traces. Evaluate models on Terminal-Bench and LHTB.</p>
+        <p>Python, Bash, Docker, Terminal-Bench, LHTB, hidden tests, subtask scoring, failure analysis.</p>
+        <p><em>Evaluation should reveal how agents progress and where they fail.</em></p>
       </article>
       <article class="experience-entry">
         <h3>Training data</h3>
-        <p>Generate terminal tasks with reference solutions and tests, and filter successful trajectories for supervised fine-tuning (SFT) and reinforcement learning (RL). Use sparse autoencoders to identify missing features and guide data synthesis.</p>
+        <p>PyTorch, Hugging Face Transformers, sparse autoencoders, task synthesis, trajectory filtering, supervised fine-tuning (SFT), PPO.</p>
+        <p><em>Judge data by task coverage and learning gains under a fixed training budget.</em></p>
       </article>
     </section>
 

@@ -332,6 +332,11 @@
       "year": 2020,
       "recipients": 1,
       "cohort": 155
+    },
+    "scholarships_received": {
+      "undergraduate": 10,
+      "graduate": 8,
+      "source": "Zhongzhi Li, direct confirmation in this conversation"
     }
   },
   "service": {
@@ -354,5 +359,29 @@
     },
     "documentation": "https://huggingface.co/docs/huggingface_hub/main/package_reference/hf_api#huggingface_hub.DatasetInfo",
     "rst_collection_upvotes": 18
+  },
+  "x_square_robot": {
+    "role": "Robotics Algorithm Intern",
+    "period": "May 2025 - Jul 2025",
+    "source": "User-provided original resume, main.tex, X Square Robot entry",
+    "policy": "Diffusion-based vision-language-action policies",
+    "acceleration_methods_compared": 4,
+    "method": "Model distillation",
+    "inference_speedup": [
+      2,
+      3
+    ],
+    "deployment_stack": [
+      "PyTorch",
+      "ONNX",
+      "TensorRT"
+    ],
+    "verification": "Per-module tests and numerical parity checks against PyTorch with fixed sampling randomness",
+    "deliverables": [
+      "Deployment image",
+      "Conversion scripts",
+      "Documentation",
+      "Integration with team testing and CI/CD"
+    ]
   }
 }
