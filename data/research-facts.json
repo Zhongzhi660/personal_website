@@ -19,7 +19,7 @@
     "source": "https://scholar.google.com/citations?user=tZTDtW4AAAAJ&hl=en"
   },
   "lhtb": {
-    "role": "Core contributor",
+    "role": "Co-first author",
     "tasks": 46,
     "categories": 9,
     "personal_task_contributions": 30,
@@ -60,7 +60,22 @@
     "pass_threshold": "reward >= 0.95",
     "minimal_progress_runs": 241,
     "near_misses_within_partial_runs": 90,
-    "near_miss_threshold": "0.75 <= reward < 0.95"
+    "near_miss_threshold": "0.75 <= reward < 0.95",
+    "project_role_source": "Zhongzhi Li, author confirmation",
+    "paper_notation": "† Core contribution",
+    "inspect_catalog": "https://inspect.aisi.org.uk/evals/",
+    "official_benchmark_catalog": "https://huggingface.co/datasets?benchmark=benchmark:official",
+    "external_uses": {
+      "held_out_T1_evaluation": "https://jyyang26.github.io/t1/",
+      "miniMax_M3_result": "https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/main/.eval_results/lhtb.yaml",
+      "kimi_k2_6_evaluated_in_LHTB_paper": "https://arxiv.org/html/2607.08964v3#S3.SS2",
+      "naive": "https://usenaive.ai/blogs/introducing-vetta",
+      "agent_behavior": "https://arxiv.org/abs/2609.32776",
+      "context_management": "https://arxiv.org/abs/2609.34649",
+      "procedure_following": "https://arxiv.org/abs/2611.10884"
+    },
+    "tldr_ai": "https://ai.tldr.tech/p/2026-07-14-tldr-ai",
+    "reported_musk_posts": 3
   },
   "rst": {
     "role": "Co-first author, listed first",
@@ -116,7 +131,24 @@
           22.07
         ]
       }
-    }
+    },
+    "size_comparison": {
+      "TMax-15K_tasks": 14600,
+      "source": "https://arxiv.org/html/2608.05466v4#S2.T1"
+    },
+    "laion_subset_tasks": 984,
+    "reuse": {
+      "Prime Intellect": "https://huggingface.co/datasets/PrimeIntellect/Recursive-Task-Synthesis",
+      "TMax": "https://huggingface.co/datasets/TMaxxx/agent-task-recursive-task-synthesis",
+      "OpenAthena": "https://huggingface.co/datasets/open-athena/recursive-task-synthesis-glm-5.3-rollouts",
+      "LAION": "https://huggingface.co/datasets/laion/rts-1k-rootless-apptainer"
+    },
+    "follow_up": {
+      "AutoEnvScaling": "https://arxiv.org/html/2610.14163",
+      "Terminal-Universe": "https://arxiv.org/html/2609.04148",
+      "EvoMCP": "https://arxiv.org/html/2610.41479"
+    },
+    "alpha_signal": "https://alphasignal.ai/deep_dive/when-to-gate-recursive-terminal-task-synthesis"
   },
   "less_is_enough": {
     "role": "Co-first author, listed first",
@@ -126,7 +158,23 @@
     "comparison_examples": 300000,
     "comparison_metric": "AlpacaEval 2.0 win rate",
     "source": "https://arxiv.org/abs/2602.10388",
-    "figure": "https://arxiv.org/html/2602.10388#S0.F1"
+    "figure": "https://arxiv.org/html/2602.10388#S0.F1",
+    "tasks": [
+      "Instruction following",
+      "Reward modeling",
+      "Toxicity detection",
+      "Behavior steering"
+    ],
+    "constant_size_ablation": {
+      "synthetic_examples": 200,
+      "missing_feature_coverage_percent": [
+        30,
+        60,
+        90,
+        100
+      ],
+      "source": "https://arxiv.org/html/2602.10388v4#S7.F4"
+    }
   },
   "swr": {
     "role": "Co-first author, listed first",
