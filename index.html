@@ -75,7 +75,7 @@
           <h1 class="name">Zhongzhi Li (<span lang="zh-Hans">李忠智</span>)</h1>
           <p>I’m a Ph.D. student in <a href="https://computing.uga.edu/">Computer Science</a> at the University of Georgia, advised by <a href="https://ninghaohello.github.io/">Dr. Ninghao Liu</a>. I expect to graduate in May 2028.</p>
           <p>I believe that <strong>data is the foundation of AI</strong>. Progress in long-horizon agents and AI for Science is often limited by the lack of high-quality training data. I study how to identify and synthesize the data that matters most for each task.</p>
-          <p>At <a href="#experience">Tencent America</a>, I built environments that test agents’ solutions on hidden inputs. I also co-developed <a href="#rst">RST</a> and designed 30 of the 46 original <a href="#lhtb">LHTB</a> tasks.</p>
+          <p>At <a href="#experience">Tencent America</a>, I designed 30 of the 46 original <a href="#lhtb">LHTB</a> tasks, co-developed <a href="#rst">RST</a> to generate training data, and helped turn 500 workflows into <strong>3,000 scientific computing tasks</strong>.</p>
         </div>
         <p>In 2025, I earned my M.Eng. in Aerospace Science and Technology from <a href="https://ciram.fudan.edu.cn/" title="复旦大学智能机器人与先进制造创新学院">Fudan University’s College of Intelligent Robotics and Advanced Manufacturing</a>.</p>
         <p class="availability">I’m seeking a <strong>Summer 2027 research internship</strong> in AI agents, training data, and LLM post-training.</p>
@@ -105,7 +105,7 @@
           <h3><a href="https://arxiv.org/abs/2602.10388">Less is Enough</a><span class="research-role">ICML 2026 Oral · Co-first author, listed first</span></h3>
           <div class="evidence">
             <div>
-              <p>How can we tell whether a training set covers the skills a model needs? I proposed <strong>Feature Activation Coverage (FAC)</strong> to measure the diversity of LLM post-training data in the feature space of a sparse autoencoder (SAE).</p>
+              <p>How can we tell whether a training set covers the skills a model needs? To measure diversity in LLM post-training data, I proposed <strong>Feature Activation Coverage (FAC)</strong>. It tracks which task-relevant features a dataset activates in the feature space of a sparse autoencoder (SAE).</p>
               <p>We used the SAE to identify task-relevant features missing from a seed dataset, then synthesized examples to activate them. Higher coverage correlated with better performance on instruction following, reward modeling, toxicity detection and behavior steering.</p>
             </div>
             <figure class="experiment-plot">
@@ -164,7 +164,7 @@
             </figure>
           </div>
           <p>Starting from 639 seeds, we generated 37,484 verified tasks over 15 rounds at an average API cost of <strong>$0.05 per accepted task</strong>. That is more than <strong>2.5×</strong> the 14,600 tasks in TMax-15K, the largest earlier automated collection in <a href="https://arxiv.org/html/2608.05466v4#S2.T1">our comparison</a>.</p>
-          <p>I trained Qwen3.5-27B on RST with PPO. On Terminal-Bench Hard, a held-out set of 100 tasks from TMax-15K, the model improved by <strong>9.33 percentage points</strong>.</p>
+          <p>To test whether the training data helped on unfamiliar tasks, I trained Qwen3.5-27B on RST with PPO. Its score on Terminal-Bench Hard, a held-out set of 100 tasks from TMax-15K, rose from <strong>22.67% to 32.00%</strong>, a gain of 9.33 percentage points.</p>
           <details class="experiment">
             <summary>Compare the base model and PPO on three benchmarks</summary>
             <table>
@@ -189,8 +189,8 @@
         <h3>Agent Algorithm Intern · <a href="https://www.tencent.com/en-us/">Tencent America LLC</a></h3>
         <p class="experience-meta">Hunyuan LLM Frontier · Bellevue, WA, US · May–Aug 2026</p>
         <ul class="internship-work">
-          <li>To evaluate long-horizon agents, we built <strong><a href="#lhtb">Long-Horizon-Terminal-Bench (LHTB)</a></strong>, which scores each subtask to measure partial progress. I designed and implemented 30 of the 46 original tasks.</li>
-          <li>To generate training data for terminal agents, I co-developed <strong><a href="#rst">Recursive Synthetic Terminal Tasks (RST)</a></strong>. It creates harder tasks by extending working solutions and writing matching instructions and tests. I used these tasks to train agents with reinforcement learning. We publicly released <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">37,484 verified, executable terminal tasks</a></strong> and <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">327,189 agent trajectories</a></strong> generated across 15 rounds of recursive synthesis.</li>
+          <li>To evaluate long-horizon agents, we built <strong><a href="#lhtb">Long-Horizon-Terminal-Bench (LHTB)</a></strong>. Subtask scores distinguish a near miss from a run that makes little progress. My contributions included designing and implementing 30 of the 46 original tasks.</li>
+          <li>To generate training data for terminal agents, I co-developed <strong><a href="#rst">Recursive Synthetic Terminal Tasks (RST)</a></strong>. RST extends working solutions to create harder tasks, then generates matching instructions and tests. We publicly released <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">37,484 verified, executable terminal tasks</a></strong> and <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">327,189 agent trajectories</a></strong> generated across 15 rounds of recursive synthesis.</li>
           <li>To extend agent training beyond software engineering, we introduced <strong><a href="https://arxiv.org/abs/2610.02710">Software Workflows Reconstruction (SWR)</a></strong>, turning 500 workflows across six domains into <strong>3,000 scientific computing tasks</strong>.</li>
         </ul>
         <details class="experiment">
