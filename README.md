@@ -18,7 +18,7 @@ Open `http://localhost:8000`. Check the desktop and mobile layouts and expand th
 
 ## Keep content synchronized
 
-- `index.html`: concise introduction, the 11 selected papers in resume order, honors and experience. Only the three main research contributions have summaries. Skills, other publications and news expand on demand.
+- `index.html`: one-paragraph introduction, the first 8 selected papers in resume order, honors and experience. The remaining 3 selected papers precede 4 other papers in the expandable publication list. Only the three main research contributions have summaries. Skills and news expand on demand.
 - `research.html`: detailed contributions, controlled experiments, external adoption and their sources. Keep the compact homepage summaries consistent with this page.
 - `home.css`: homepage layout. `stylesheet.css`: research detail layout.
 - `navigation.js`: opens folded content for direct section links, including nested details.
