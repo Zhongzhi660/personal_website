@@ -2,7 +2,7 @@
 
 Ph.D. student in the [School of Computing](https://computing.uga.edu/) at the University of Georgia, advised by [Dr. Ninghao Liu](https://ninghaohello.github.io/). I earned my M.Eng. in Aerospace Science and Technology from Fudan University’s [College of Intelligent Robotics and Advanced Manufacturing](https://ciram.fudan.edu.cn/) in 2025.
 
-I study data-centric learning for long-horizon AI agents. I build training environments and test which tasks and trajectories help agents solve new problems under a fixed training budget.
+I believe that **data is the foundation of machine intelligence**. Progress in long-horizon agents, AI for Science, and robotics is often limited by the lack of high-quality training data. I study how to identify and synthesize the data that matters most for each task.
 
 **Website:** [zhongzhi660.github.io/personal_website](https://zhongzhi660.github.io/personal_website/)
 
