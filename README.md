@@ -21,6 +21,7 @@ Open `http://localhost:8000`. Check the desktop and mobile layouts and expand th
 - `index.html`: one-paragraph introduction, the first 8 selected papers in resume order, honors and experience. The remaining 3 selected papers precede 4 other papers in the expandable publication list. Only the three main research contributions have summaries. Skills and news expand on demand.
 - `research.html`: detailed contributions, controlled experiments, external adoption and their sources. Keep the compact homepage summaries consistent with this page.
 - `home.css`: homepage layout. `stylesheet.css`: research detail layout.
+- The homepage stylesheet URL includes a version derived from its SHA-256 hash. Update that version with CSS changes so browsers load the stylesheet that matches the page structure.
 - `navigation.js`: opens folded content for direct section links, including nested details.
 - `data/resume.pdf`: the compiled resume; always copy the same artifact from the resume repository.
 - `data/research-facts.json`: factual record copied from the resume repository. It records sources, author roles, and historical snapshot dates. It does not generate HTML automatically.
