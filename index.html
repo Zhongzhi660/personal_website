@@ -105,8 +105,8 @@
           <h3><a href="https://arxiv.org/abs/2602.10388">Less is Enough</a><span class="research-role">ICML 2026 Oral · Co-first author, listed first</span></h3>
           <div class="evidence">
             <div>
-              <p>How can we tell whether a training set covers the skills a model needs? To measure diversity in LLM post-training data, I proposed <strong>Feature Activation Coverage (FAC)</strong>. It tracks which task-relevant features a dataset activates in the feature space of a sparse autoencoder (SAE).</p>
-              <p>We used the SAE to identify task-relevant features missing from a seed dataset, then synthesized examples to activate them. Higher coverage correlated with better performance on instruction following, reward modeling, toxicity detection and behavior steering.</p>
+              <p>Data diversity is critical to LLM training, yet text-based metrics poorly reflect task-relevant coverage. We proposed <strong>Feature Activation Coverage (FAC)</strong> to measure diversity in sparse autoencoder (SAE) feature space and identify task-relevant features missing from a seed dataset.</p>
+              <p>FAC guides the synthesis of examples covering those missing features. Higher coverage correlated with better performance on instruction following, reward modeling, toxicity detection and behavior steering.</p>
             </div>
             <figure class="experiment-plot">
               <figcaption>Training examples for instruction following</figcaption>
@@ -126,7 +126,7 @@
           <h3><a href="https://arxiv.org/abs/2607.08964">Long-Horizon-Terminal-Bench</a><span class="research-role">LHTB · Co-first author</span></h3>
           <div class="evidence">
             <div>
-              <p>Two agents can fail the same task at very different stages. We scored individual subtasks to see which steps each agent completed. I designed and implemented <strong>30 of the original 46 tasks</strong> and <a href="https://arxiv.org/abs/2610.14146">12 of the 31 added in LHTB 2.0</a>.</p>
+              <p>Binary outcomes obscure agents’ progress on complex, long-horizon tasks. LHTB evaluates sustained planning and execution through tasks with fine-grained subtask grading. My contributions include designing and implementing <strong>30 of the original 46 tasks</strong> and <a href="https://arxiv.org/abs/2610.14146">12 of the 31 added in LHTB 2.0</a>.</p>
               <p>Across 17 models, <strong>62.8% of runs</strong> earned partial credit. We saw 90 near misses (scores from 0.75 to below 0.95) and 50 passes. <a href="https://arxiv.org/html/2607.08964v3#S3.SS2">Kimi K2.6</a>, for example, passed no tasks but came close on five.</p>
             </div>
             <figure class="experiment-plot">
@@ -143,7 +143,7 @@
           <p>Hugging Face lists LHTB as an <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Official Benchmark</a> alongside <a href="https://huggingface.co/datasets/harborframework/terminal-bench-2.0">Terminal-Bench 2.0</a> and <a href="https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro">SWE-bench Pro</a>. The UK AI Security Institute’s <a href="https://inspect.aisi.org.uk/evals/">Inspect catalog</a> includes both LHTB versions through Inspect Harbor.</p>
           <details class="experiment">
             <summary>Where did agents stop?</summary>
-            <p>Agents ran out of time in <a href="https://arxiv.org/html/2607.08964v3#S3.F6">79% of unresolved runs</a>. Other agents stopped before the time limit, sometimes just short of the passing threshold. Subtask scores helped distinguish those cases from runs that made little progress.</p>
+            <p>Agents ran out of time in <a href="https://arxiv.org/html/2607.08964v3#S3.F6">79% of unresolved runs</a>. Other agents stopped before the time limit, sometimes just short of the passing threshold. Combining subtask completion scores with termination records identifies how much work agents completed and whether they stopped voluntarily or exhausted the time budget.</p>
           </details>
           <p class="resources"><a href="https://arxiv.org/abs/2607.08964">Paper</a><a href="https://zli12321.github.io/LHTB/">Project</a><a href="https://github.com/zli12321/LHTB">Code</a><a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Dataset</a><a href="https://zli12321.github.io/LHTB/leaderboard.html">Leaderboard</a><a href="#lhtb-impact">External use</a></p>
         </article>
@@ -151,7 +151,7 @@
           <h3><a href="https://arxiv.org/abs/2608.05466">Recursive Synthesis for Long-Horizon Terminal Tasks</a><span class="research-role">RST · Co-first author, listed first</span></h3>
           <div class="evidence">
             <div>
-              <p>When a generator writes a task description first, its instructions, tests and solution can disagree. I co-developed RST to extend and run a working solution first, then write instructions and tests that match its behavior.</p>
+              <p>Long-horizon agent training is limited by the cost of constructing reliable, executable tasks. Manual authoring is expensive, and directly generated tasks often have inconsistent instructions, solutions and tests. We developed RST to extend and execute verified solutions, generate matching instructions and tests, and reuse validated tasks for further synthesis.</p>
               <p>With the seed pool fixed, this change raised the share of tasks passing validation from <strong>41.8% to 65.9%</strong>. Using verified tasks as seeds for the next round raised it to <strong>74.1%</strong>.</p>
             </div>
             <figure class="experiment-plot">
@@ -164,7 +164,7 @@
             </figure>
           </div>
           <p>Starting from 639 seeds, we generated 37,484 verified tasks over 15 rounds at an average API cost of <strong>$0.05 per accepted task</strong>. That is more than <strong>2.5×</strong> the 14,600 tasks in TMax-15K, the largest earlier automated collection in <a href="https://arxiv.org/html/2608.05466v4#S2.T1">our comparison</a>.</p>
-          <p>To test whether the training data helped on unfamiliar tasks, I trained Qwen3.5-27B on RST with PPO. Its score on Terminal-Bench Hard, a held-out set of 100 tasks from TMax-15K, rose from <strong>22.67% to 32.00%</strong>, a gain of 9.33 percentage points.</p>
+          <p>My work also included training Qwen3.5-27B on RST with PPO to evaluate transfer to unfamiliar tasks. Its score on Terminal-Bench Hard, a held-out set of 100 tasks from TMax-15K, rose from <strong>22.67% to 32.00%</strong>, a gain of 9.33 percentage points.</p>
           <details class="experiment">
             <summary>Compare the base model and PPO on three benchmarks</summary>
             <table>
@@ -189,8 +189,8 @@
         <h3>Agent Algorithm Intern · <a href="https://www.tencent.com/en-us/">Tencent America LLC</a></h3>
         <p class="experience-meta">Hunyuan LLM Frontier · Bellevue, WA, US · May–Aug 2026</p>
         <ul class="internship-work">
-          <li>To evaluate long-horizon agents, we built <strong><a href="#lhtb">Long-Horizon-Terminal-Bench (LHTB)</a></strong>. Subtask scores distinguish a near miss from a run that makes little progress. My contributions included designing and implementing 30 of the 46 original tasks.</li>
-          <li>To generate training data for terminal agents, I co-developed <strong><a href="#rst">Recursive Synthetic Terminal Tasks (RST)</a></strong>. RST extends working solutions to create harder tasks, then generates matching instructions and tests. We publicly released <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">37,484 verified, executable terminal tasks</a></strong> and <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">327,189 agent trajectories</a></strong> generated across 15 rounds of recursive synthesis.</li>
+          <li>To measure agents’ sustained progress on complex workflows, we introduced <strong><a href="#lhtb">Long-Horizon-Terminal-Bench (LHTB)</a></strong> with long-horizon terminal tasks and fine-grained subtask evaluation. My contributions included designing and implementing 30 of the 46 original tasks.</li>
+          <li>Co-developed <strong><a href="#rst">Recursive Synthetic Terminal Tasks (RST)</a></strong> to train terminal agents. RST extends working solutions to create harder tasks, then generates matching instructions and tests. We publicly released <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">37,484 verified, executable terminal tasks</a></strong> and <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">327,189 agent trajectories</a></strong> generated across 15 rounds of recursive synthesis.</li>
           <li>To extend agent training beyond software engineering, we introduced <strong><a href="https://arxiv.org/abs/2610.02710">Software Workflows Reconstruction (SWR)</a></strong>, turning 500 workflows across six domains into <strong>3,000 scientific computing tasks</strong>.</li>
         </ul>
         <details class="experiment">
