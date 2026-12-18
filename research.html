@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research contributions in training data synthesis and long-horizon agents, with controlled experiments and sources for external adoption.">
+  <meta name="author" content="Zhongzhi Li">
+  <meta name="theme-color" content="#1772d0">
+  <link rel="canonical" href="https://zhongzhi660.github.io/personal_website/research.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research &amp; Impact · Zhongzhi Li">
+  <meta property="og:description" content="Research contributions in training data synthesis and long-horizon agents, with controlled experiments and sources for external adoption.">
+  <meta property="og:url" content="https://zhongzhi660.github.io/personal_website/research.html">
+  <meta property="og:image" content="https://zhongzhi660.github.io/personal_website/images/og_card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zhongzhi Li — Ph.D. Student at the University of Georgia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@Zhongzhi4402952">
+  <meta name="twitter:title" content="Research &amp; Impact · Zhongzhi Li">
+  <meta name="twitter:description" content="Research contributions in training data synthesis and long-horizon agents, with controlled experiments and sources for external adoption.">
+  <meta name="twitter:image" content="https://zhongzhi660.github.io/personal_website/images/og_card.jpg">
+  <title>Research &amp; Impact · Zhongzhi Li</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="navigation.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zhongzhi Li",
+    "alternateName": "李忠智",
+    "url": "https://zhongzhi660.github.io/personal_website/",
+    "image": "https://zhongzhi660.github.io/personal_website/images/me.jpg",
+    "jobTitle": "Ph.D. Student",
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Georgia, School of Computing",
+      "url": "https://computing.uga.edu/"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "College of Intelligent Robotics and Advanced Manufacturing",
+      "alternateName": "复旦大学智能机器人与先进制造创新学院",
+      "url": "https://ciram.fudan.edu.cn/",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Fudan University",
+        "url": "https://www.fudan.edu.cn/"
+      }
+    },
+    "email": "mailto:zl22754@uga.edu",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=tZTDtW4AAAAJ",
+      "https://github.com/Zhongzhi660",
+      "https://huggingface.co/Zhongzhi1228",
+      "https://x.com/Zhongzhi4402952",
+      "https://www.linkedin.com/in/zhongzhi-li-167b333b1/"
+    ],
+    "knowsAbout": [
+      "Long-horizon AI agents",
+      "Training data synthesis",
+      "Reinforcement learning",
+      "Agent evaluation",
+      "Foundation-model interpretability"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <main class="container" id="main-content">
+    <p><a href="index.html">← Zhongzhi Li</a> · <a href="data/resume.pdf">CV</a></p>
+    <h1 class="name">Research &amp; Impact</h1>
+    <p>Research contributions, controlled experiments and external adoption.</p>
+    <nav class="section-nav" aria-label="Research sections"><a href="#research">Contributions</a><a href="#impact">External impact</a><a href="#experience">Scientific training data</a><a href="index.html">Home</a></nav>
+    <section aria-labelledby="research">
+      <h2 id="research">Selected Research Contributions</h2>
+      <div class="research-highlights">
+        <article id="fac">
+          <h3><a href="https://arxiv.org/abs/2602.10388">Less is Enough</a><span class="research-role">ICML 2026 Oral · Co-first author, listed first</span></h3>
+          <div class="evidence">
+            <div>
+              <p>Data diversity is critical to LLM training, yet text-based metrics poorly reflect task-relevant coverage. We proposed <strong>Feature Activation Coverage (FAC)</strong> to measure diversity in sparse autoencoder (SAE) feature space and identify task-relevant features missing from a seed dataset.</p>
+              <p>FAC guides the synthesis of examples covering those missing features. Higher coverage correlated with better performance on instruction following, reward modeling, toxicity detection and behavior steering.</p>
+            </div>
+            <figure class="experiment-plot">
+              <figcaption>Training examples for instruction following</figcaption>
+              <div class="range best"><span>FAC synthesis</span><b>2,000</b><i style="--bar:0.666667%"></i></div>
+              <div class="range"><span>Magpie</span><b>300,000</b><i style="--bar:100%"></i></div>
+              <small>Comparable AlpacaEval 2.0 win rates · <a href="https://arxiv.org/html/2602.10388#S0.F1">Figure 1</a></small>
+            </figure>
+          </div>
+          <p>On AlpacaEval 2.0, training on <strong>2,000 synthetic examples</strong> yielded a win rate comparable to the published Magpie result with <strong>150× as many examples</strong>.</p>
+          <details class="experiment">
+            <summary>Does broader coverage help when the dataset size stays fixed?</summary>
+            <p>We held the number of synthetic examples at 200 and targeted 30%, 60%, 90% or 100% of the missing features. Toxicity detection improved at each step. <a href="https://arxiv.org/html/2602.10388v4#S7.F4">Figure 4</a> shows the effect of broader coverage with the number of examples held constant.</p>
+          </details>
+          <p class="resources"><a href="https://arxiv.org/abs/2602.10388">Paper</a><a href="https://github.com/Zhongzhi660/FAC-Synthesis">Code</a></p>
+        </article>
+        <article id="lhtb">
+          <h3><a href="https://arxiv.org/abs/2607.08964">Long-Horizon-Terminal-Bench</a><span class="research-role">LHTB · Co-first author</span></h3>
+          <div class="evidence">
+            <div>
+              <p>Binary outcomes obscure agents’ progress on complex, long-horizon tasks. LHTB evaluates sustained planning and execution through tasks with fine-grained subtask grading. My contributions include designing and implementing <strong>30 of the original 46 tasks</strong> and <a href="https://arxiv.org/abs/2610.14146">12 of the 31 added in LHTB 2.0</a>.</p>
+              <p>Across 17 models, <strong>62.8% of runs</strong> earned partial credit. We saw 90 near misses (scores from 0.75 to below 0.95) and 50 passes. <a href="https://arxiv.org/html/2607.08964v3#S3.SS2">Kimi K2.6</a>, for example, passed no tasks but came close on five.</p>
+            </div>
+            <figure class="experiment-plot">
+              <figcaption>Outcomes across 782 runs</figcaption>
+              <div class="outcomes" aria-hidden="true"><i></i><i></i><i></i></div>
+              <ul class="legend">
+                <li>Passed (≥ 0.95) <b>50</b></li>
+                <li>Partial credit <b>491</b></li>
+                <li>Minimal progress (&lt; 0.05) <b>241</b></li>
+              </ul>
+              <small>17 models × 46 tasks · <a href="https://arxiv.org/html/2607.08964v3#S3.F4">Figure 4</a></small>
+            </figure>
+          </div>
+          <p>Hugging Face lists LHTB as an <a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Official Benchmark</a> alongside <a href="https://huggingface.co/datasets/harborframework/terminal-bench-2.0">Terminal-Bench 2.0</a> and <a href="https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro">SWE-bench Pro</a>. The UK AI Security Institute’s <a href="https://inspect.aisi.org.uk/evals/">Inspect catalog</a> includes both LHTB versions through Inspect Harbor.</p>
+          <details class="experiment">
+            <summary>Where did agents stop?</summary>
+            <p>Agents ran out of time in <a href="https://arxiv.org/html/2607.08964v3#S3.F6">79% of unresolved runs</a>. Other agents stopped before the time limit, sometimes just short of the passing threshold. Combining subtask completion scores with termination records identifies how much work agents completed and whether they stopped voluntarily or exhausted the time budget.</p>
+          </details>
+          <p class="resources"><a href="https://arxiv.org/abs/2607.08964">Paper</a><a href="https://zli12321.github.io/LHTB/">Project</a><a href="https://github.com/zli12321/LHTB">Code</a><a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench">Dataset</a><a href="https://zli12321.github.io/LHTB/leaderboard.html">Leaderboard</a><a href="#lhtb-impact">External use</a></p>
+        </article>
+        <article id="rst">
+          <h3><a href="https://arxiv.org/abs/2608.05466">Recursive Synthesis for Long-Horizon Terminal Tasks</a><span class="research-role">RST · Co-first author, listed first</span></h3>
+          <div class="evidence">
+            <div>
+              <p>Long-horizon agent training is limited by the cost of constructing reliable, executable tasks. Manual authoring is expensive, and directly generated tasks often have inconsistent instructions, solutions and tests. We developed RST to extend and execute verified solutions, generate matching instructions and tests, and reuse validated tasks for further synthesis.</p>
+              <p>With the seed pool fixed, this change raised the share of tasks passing validation from <strong>41.8% to 65.9%</strong>. Using verified tasks as seeds for the next round raised it to <strong>74.1%</strong>.</p>
+            </div>
+            <figure class="experiment-plot">
+              <figcaption>Tasks passing validation</figcaption>
+              <div class="range"><span>Instructions first · fixed seeds</span><b>41.8%</b><i style="--bar:41.8%"></i></div>
+              <div class="range"><span>Instructions first · reuse</span><b>55.0%</b><i style="--bar:55%"></i></div>
+              <div class="range"><span>Solutions first · fixed seeds</span><b>65.9%</b><i style="--bar:65.9%"></i></div>
+              <div class="range best"><span>Solutions first · reuse</span><b>74.1%</b><i style="--bar:74.1%"></i></div>
+              <small>Three-round means · <a href="https://arxiv.org/html/2608.05466v4#S5.T3">Table 3</a></small>
+            </figure>
+          </div>
+          <p>Starting from 639 seeds, we generated 37,484 verified tasks over 15 rounds at an average API cost of <strong>$0.05 per accepted task</strong>. That is more than <strong>2.5×</strong> the 14,600 tasks in TMax-15K, the largest earlier automated collection in <a href="https://arxiv.org/html/2608.05466v4#S2.T1">our comparison</a>.</p>
+          <p>My work also included training Qwen3.5-27B on RST with PPO to evaluate transfer to unfamiliar tasks. Its score on Terminal-Bench Hard, a held-out set of 100 tasks from TMax-15K, rose from <strong>22.67% to 32.00%</strong>, a gain of 9.33 percentage points.</p>
+          <details class="experiment">
+            <summary>Compare the base model and PPO on three benchmarks</summary>
+            <table>
+              <caption>Qwen3.5-27B, mean of three evaluation runs · <a href="https://arxiv.org/html/2608.05466v4#S5.T6">Table 6</a></caption>
+              <thead><tr><th scope="col">Benchmark</th><th scope="col">Base</th><th scope="col">RST + PPO</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Terminal-Bench 2</th><td>41.20%</td><td>49.44%</td></tr>
+                <tr><th scope="row">Terminal-Bench Hard</th><td>22.67%</td><td>32.00%</td></tr>
+                <tr><th scope="row">LHTB</th><td>18.10%</td><td>22.07%</td></tr>
+              </tbody>
+            </table>
+          </details>
+          <p>In an <a href="#rst-impact">independent evaluation by Ai2 and the University of Washington</a>, RST earned the highest mean Terminal-Bench Lite score among 12 existing training datasets.</p>
+          <p class="resources"><a href="https://arxiv.org/abs/2608.05466">Paper</a><a href="https://zhongzhi660.github.io/recursive-verified-synthesis-site/">Project</a><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">Tasks</a><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">Trajectories</a><a href="https://huggingface.co/collections/Zhongzhi1228/recursive-synthesis-for-long-horizon-terminal-tasks">Models</a><a href="#rst-impact">Data reuse</a></p>
+        </article>
+      </div>
+        </section>
+
+    <section aria-labelledby="impact">
+      <h2 id="impact">External Adoption &amp; Research Impact</h2>
+      <div class="impact-block">
+        <h3 class="impact-title" id="lhtb-impact">Long-Horizon-Terminal-Bench</h3>
+        <p class="impact-headline"><a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench"><strong>83,818 total downloads</strong></a> as of December 17, 2026 (10,517 in the preceding 30 days) · <a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ">49 citations</a> as of December 16, 2026</p>
+        <ul class="impact-list">
+          <li><strong>Agent evaluation.</strong> Tencent Hunyuan evaluated its <a href="https://jyyang26.github.io/t1/">122B T1 agent</a> on LHTB. MiniMax published <a href="https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/main/.eval_results/lhtb.yaml">M3 results</a> in its model repository. Our <a href="https://arxiv.org/html/2607.08964v3#S3.SS2">benchmark study</a> also evaluated Moonshot AI’s Kimi K2.6. <a href="https://usenaive.ai/blogs/introducing-vetta">Naive</a> used LHTB to compare the cost of agent systems running the same model.</li>
+          <li><strong>Independent studies.</strong> Researchers at <a href="https://arxiv.org/abs/2611.10884">Oxford</a> used an LHTB task to study how agents optimize DuckDB queries. A <a href="https://arxiv.org/abs/2610.17616">Penn and Notre Dame study</a> compared three coding systems on five LHTB tasks. StateHarness earned a mean reward of 0.576, up from 0.427 for unmodified Claude Code.</li>
+          <li><strong>Agent behavior.</strong> A <a href="https://arxiv.org/abs/2609.32776">CMU, Johns Hopkins and Fudan collaboration</a> analyzed LHTB trajectories to study behavioral differences among agents. Researchers at <a href="https://arxiv.org/abs/2609.34649">Fudan</a> also evaluated how agents manage context across all 46 original tasks.</li>
+          <li><strong>Public discussion.</strong> <a href="https://ai.tldr.tech/p/2026-07-14-tldr-ai">TLDR AI</a> featured LHTB in its July 14 issue. Elon Musk shared LHTB results three times on X, with a reported <strong>12.8 million views</strong> across the three posts.</li>
+        </ul>
+      </div>
+      <div class="impact-block">
+        <h3 class="impact-title" id="rst-impact">Recursive Synthesis for Long-Horizon Terminal Tasks</h3>
+        <p class="impact-headline"><strong>36,724 total downloads</strong> across the original <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">tasks</a> and <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">trajectories</a> as of December 17, 2026 · <a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ">34 citations</a> as of December 16, 2026</p>
+        <details class="experiment" id="rst-downloads">
+          <summary>Hugging Face downloads by dataset and checkpoint</summary>
+          <table>
+            <caption><a href="https://huggingface.co/collections/Zhongzhi1228/recursive-synthesis-for-long-horizon-terminal-tasks">RST collection</a> and LAION subset · December 17, 2026</caption>
+            <thead><tr><th scope="col">Resource</th><th scope="col">All time</th><th scope="col">Last 30 days</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">Terminal tasks</a></th><td>30,709</td><td>1,503</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">Agent trajectories</a></th><td>6,015</td><td>814</td></tr>
+              <tr><th scope="row"><strong>Both RST datasets</strong></th><td><strong>36,724</strong></td><td><strong>2,317</strong></td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="row"><a href="https://huggingface.co/datasets/laion/rts-1k-rootless-apptainer">LAION subset</a></th><td>45,987</td><td>1,159</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/datasets/Zhongzhi1228/Terminal-Bench-Hard">Terminal-Bench Hard</a></th><td>11,962</td><td>3,424</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/Zhongzhi1228/Qwen3.5-27B-SFT">Qwen3.5-27B SFT</a></th><td>151</td><td>11</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/Zhongzhi1228/Qwen3.5-122B-A10B-SFT">Qwen3.5-122B-A10B SFT</a></th><td>440</td><td>257</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/Zhongzhi1228/Qwen3.5-27B-RL">Qwen3.5-27B RL</a></th><td>119</td><td>11</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <ul class="impact-list">
+          <li><strong>Independent training comparison.</strong> Ai2 and the University of Washington trained Qwen3.5-9B on 12 existing datasets using the same <a href="https://arxiv.org/html/2606.23321v2#S4.T2">TMax training recipe</a>. RST had the highest mean score among those 12 on Terminal-Bench Lite (<strong>63.4 ± 1.8</strong>). The authors’ new TMax-13k dataset scored 65.6 ± 2.0.</li>
+          <li><strong>Task depth.</strong> Researchers from Microsoft Research, IBM Research, Notre Dame and CMU <a href="https://arxiv.org/abs/2611.01927">audited six datasets</a>. RST had the deepest tasks among the four synthetic datasets. The audit also found room for improvement. Of the RST tasks the agent solved, 79% required at most three turns after independent actions were grouped together.</li>
+          <li><strong>Follow-up research.</strong> Microsoft Research collaborators used RST and Environment Evolution to design a baseline for <a href="https://arxiv.org/html/2610.14163">AutoEnvScaling</a>. Alibaba’s Qwen team compared <a href="https://arxiv.org/html/2609.04148">Terminal-Universe</a> against RST-27B. The <a href="https://arxiv.org/html/2610.41479">EvoMCP</a> authors at Shanghai Jiao Tong University and Ant Group cite RST’s reuse of verified tasks as a starting point for their work.</li>
+          <li><strong>Dataset reuse.</strong> <a href="https://huggingface.co/datasets/PrimeIntellect/Recursive-Task-Synthesis">Prime Intellect</a> released a patched version, the <a href="https://huggingface.co/datasets/TMaxxx/agent-task-recursive-task-synthesis">TMax team</a> repackaged the tasks, and <a href="https://huggingface.co/datasets/open-athena/recursive-task-synthesis-glm-5.3-rollouts">OpenAthena</a> published GLM-5.3 trajectories. <a href="https://huggingface.co/datasets/laion/rts-1k-rootless-apptainer">LAION’s 984-task subset</a> separately recorded <strong>45,987 total downloads</strong> as of December 17, 2026.</li>
+          <li><strong>Technical coverage.</strong> <a href="https://alphasignal.ai/deep_dive/when-to-gate-recursive-terminal-task-synthesis">AlphaSignal</a> examined when to use recursive synthesis and how to validate the resulting tasks.</li>
+        </ul>
+      </div>
+        </section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Research Internship</h2>
+      <article class="experience-entry">
+        <h3>Agent Algorithm Intern · <a href="https://www.tencent.com/en-us/">Tencent America LLC</a></h3>
+        <p class="experience-meta">Hunyuan LLM Frontier · Bellevue, WA, US · May–Aug 2026</p>
+        <ul class="internship-work">
+          <li>To measure agents’ sustained progress on complex workflows, we introduced <strong><a href="#lhtb">Long-Horizon-Terminal-Bench (LHTB)</a></strong> with long-horizon terminal tasks and fine-grained subtask evaluation. My contributions included designing and implementing 30 of the 46 original tasks.</li>
+          <li>Co-developed <strong><a href="#rst">Recursive Synthetic Terminal Tasks (RST)</a></strong> to train terminal agents. RST extends working solutions to create harder tasks, then generates matching instructions and tests. We publicly released <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">37,484 verified, executable terminal tasks</a></strong> and <strong><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">327,189 agent trajectories</a></strong> generated across 15 rounds of recursive synthesis.</li>
+          <li>To extend agent training beyond software engineering, we introduced <strong><a href="https://arxiv.org/abs/2610.02710">Software Workflows Reconstruction (SWR)</a></strong>, turning 500 workflows across six domains into <strong>3,000 scientific computing tasks</strong>.</li>
+        </ul>
+        <details class="experiment">
+          <summary>How did the choice of SWR training data affect agent performance?</summary>
+          <p>We drew 3,000 training examples with replacement from 1,422 distinct verified trajectories. At a fixed token budget, increasing the number of distinct trajectories from 250 to 1,422 raised Terminal-Bench 2 pass@1 from <strong>48.31% to 53.56%</strong>. Training on verified solutions also beat training on failed attempts by 6.74 percentage points with the same teacher and token budget.</p>
+          <div class="controls">
+            <table class="comparison">
+              <caption>Trajectory diversity · <a href="https://arxiv.org/html/2610.02710v2#A5.T11">Table 11</a></caption>
+              <thead><tr><th scope="col">Distinct verified trajectories</th><th scope="col">Pass@1</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">250</th><td>48.31%</td></tr>
+                <tr><th scope="row">500</th><td>49.06%</td></tr>
+                <tr><th scope="row">838</th><td>50.56%</td></tr>
+                <tr><th scope="row">1,422</th><td><strong>53.56%</strong></td></tr>
+              </tbody>
+            </table>
+            <table class="comparison">
+              <caption>Training data source · <a href="https://arxiv.org/html/2610.02710v2#A5.T10">Table 10</a></caption>
+              <thead><tr><th scope="col">Training data</th><th scope="col">Pass@1</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Base model (no tuning)</th><td>47.94%</td></tr>
+                <tr><th scope="row">Failed SWR attempts</th><td>46.82%</td></tr>
+                <tr><th scope="row">TMax-15K</th><td>49.06%</td></tr>
+                <tr><th scope="row">Verified SWR solutions</th><td><strong>53.56%</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><small>Qwen3.8-27B on Terminal-Bench 2, averaged over three seeds. Each fine-tuning run used 88.48M assistant tokens for the training loss.</small></p>
+          <details class="experiment">
+            <summary>What happened when we relaxed task validation?</summary>
+            <p>Removing the output comparison check gave us 3,348 tasks instead of 3,000, but 8% were invalid. Terminal-Bench 2 pass@1 fell from 53.56% to 48.31%. Training token budgets also differed in this <a href="https://arxiv.org/html/2610.02710v2#A8.T20">separate experiment</a>, so the score gap may reflect both factors.</p>
+          </details>
+        </details>
+        <details class="experiment">
+          <summary>How did we turn successful attempts into more training examples?</summary>
+          <p>I also contributed to <a href="https://arxiv.org/abs/2610.02826">Recursive Self-Rewrite</a>. We expanded 2,001 successful trajectories into 11,094 training examples. Fine-tuning Qwen3.8-27B on these examples raised Terminal-Bench 2 <strong>pass@3 from 57.0% to 74.2%</strong>.</p>
+        </details>
+      </article>
+        </section>
+
+    <section aria-labelledby="questions">
+      <h2 id="questions">Current Research Questions</h2>
+      <ul class="questions">
+        <li><strong>Partial success.</strong> In <a href="#experience">SWR</a>, agents learned less from failed attempts than from verified solutions. Yet many failed <a href="#lhtb">LHTB</a> runs showed progress. Can we isolate the steps worth learning from?</li>
+        <li><strong>Data selection.</strong> With a fixed token budget, when should we collect new trajectories and when should we reuse successful ones?</li>
+        <li><strong>Task difficulty.</strong> How can we generate tasks that require more decisions from an agent while keeping the answers easy to verify?</li>
+      </ul>
+        </section>
+
+    <footer><p><a href="index.html">← Back to overview</a> · <a href="data/resume.pdf">CV</a></p><p>Source dates accompany individual statistics.</p></footer>
+  </main>
+</body>
+</html>

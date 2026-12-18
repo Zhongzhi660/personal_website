@@ -8,7 +8,7 @@ I believe that **data is the foundation of AI**. Progress in long-horizon agents
 
 ## Local preview
 
-This is a static website, with no JavaScript or build dependencies.
+This is a static website with no build dependencies. A small navigation script expands folded sections when following direct links.
 
 ```sh
 python3 -m http.server 8000
@@ -18,7 +18,10 @@ Open `http://localhost:8000`. Check the desktop and mobile layouts and expand th
 
 ## Keep content synchronized
 
-- `index.html`: research contributions, publications, external impact, news, and professional experience.
+- `index.html`: concise introduction, the 11 selected papers in resume order, honors and experience. Only the three main research contributions have summaries. Skills, other publications and news expand on demand.
+- `research.html`: detailed contributions, controlled experiments, external adoption and their sources. Keep the compact homepage summaries consistent with this page.
+- `home.css`: homepage layout. `stylesheet.css`: research detail layout.
+- `navigation.js`: opens folded content for direct section links, including nested details.
 - `data/resume.pdf`: the compiled resume; always copy the same artifact from the resume repository.
 - `data/research-facts.json`: factual record copied from the resume repository. It records sources, author roles, and historical snapshot dates. It does not generate HTML automatically.
 
@@ -29,5 +32,9 @@ python3 scripts/build_resume.py --website ../personal_website
 ```
 
 When changing a fact, update the resume source, this site's HTML, and the factual record together. Rebuild the PDF and verify the two copies are byte-identical. Download counts are historical platform-reported figures, not unique users; keep original datasets and third-party copies separate. Distinguish equal contribution from core contribution as specified in each paper.
+
+The current resume is approved. The homepage redesign changes only the website. It preserves `data/resume.pdf` byte-for-byte. Changes to the website layout do not require rebuilding the resume.
+
+The homepage organization draws on [Jon Barron's short introduction and paper entries](https://jonbarron.info/), [Shunyu Yao's selected-work list](https://ysymyth.github.io/) and [Andrej Karpathy's brief career entries](https://karpathy.ai/).
 
 Design originally based on [Jon Barron's website](https://github.com/jonbarron/jonbarron_website).
