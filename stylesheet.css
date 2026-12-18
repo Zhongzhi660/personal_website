@@ -710,6 +710,8 @@ table.papers tr:last-child td {
 .experience-entry { margin: 0 0 20px; }
 .experience-entry h3 { font-size: 15px; margin: 0 0 3px; }
 .experience-entry p { margin: 4px 0; font-size: 14px; }
+.internship-work { margin: 8px 0 12px; padding-left: 20px; font-size: 14px; }
+.internship-work li + li { margin-top: 6px; }
 h2[id], #train4merge, .impact-title[id], .research-highlights article[id] { scroll-margin-top: 75px; }
 @media (max-width: 640px) {
   .header-block { min-height: 0; }

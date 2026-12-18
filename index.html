@@ -180,36 +180,46 @@
       <article class="experience-entry">
         <h3>Agent Algorithm Intern · <a href="https://www.tencent.com/en-us/">Tencent America LLC</a></h3>
         <p class="experience-meta">Hunyuan LLM Frontier · Bellevue, WA, US · May–Aug 2026</p>
-        <p>As co-first author of <a href="https://arxiv.org/abs/2610.02710">Software Workflows Reconstruction (SWR)</a>, I built environments that check an agent’s program on hidden inputs. We turned 500 scientific software workflows across six domains into <strong>3,000 tasks</strong>.</p>
-        <p>We drew 3,000 training examples from a pool of 1,422 distinct verified trajectories, allowing repeats. At a fixed training budget, using more distinct trajectories raised Terminal-Bench 2 pass@1 from <strong>48.31% to 53.56%</strong>. Verified solutions also beat failed attempts by 6.74 percentage points with the same teacher and collection protocol.</p>
-        <div class="controls">
-          <table class="comparison">
-            <caption>Trajectory diversity · <a href="https://arxiv.org/html/2610.02710v2#A5.T11">Table 11</a></caption>
-            <thead><tr><th scope="col">Distinct verified trajectories</th><th scope="col">Pass@1</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">250</th><td>48.31%</td></tr>
-              <tr><th scope="row">500</th><td>49.06%</td></tr>
-              <tr><th scope="row">838</th><td>50.56%</td></tr>
-              <tr><th scope="row">1,422</th><td><strong>53.56%</strong></td></tr>
-            </tbody>
-          </table>
-          <table class="comparison">
-            <caption>Training data source · <a href="https://arxiv.org/html/2610.02710v2#A5.T10">Table 10</a></caption>
-            <thead><tr><th scope="col">Training data</th><th scope="col">Pass@1</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Base model (no tuning)</th><td>47.94%</td></tr>
-              <tr><th scope="row">Failed SWR attempts</th><td>46.82%</td></tr>
-              <tr><th scope="row">TMax-15K</th><td>49.06%</td></tr>
-              <tr><th scope="row">Verified SWR solutions</th><td><strong>53.56%</strong></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p><small>Qwen3.8-27B on Terminal-Bench 2, averaged over three seeds. Each fine-tuning run used 88.48M assistant tokens for the training loss.</small></p>
+        <ul class="internship-work">
+          <li>To evaluate long-horizon agents, we built <strong><a href="#lhtb">Long-Horizon-Terminal-Bench (LHTB)</a></strong>, which scores each subtask to measure partial progress. I designed and implemented 30 of the 46 original tasks.</li>
+          <li>To generate training data for terminal agents, I co-developed <strong><a href="#rst">Recursive Synthetic Terminal Tasks (RST)</a></strong>. It creates harder tasks by extending working solutions and writing matching instructions and tests. I used these tasks to train agents with reinforcement learning.</li>
+          <li>To extend agent training from software engineering to scientific computing, we introduced <strong><a href="https://arxiv.org/abs/2610.02710">Software Workflows Reconstruction (SWR)</a></strong>. We turned 500 workflows across six domains into 3,000 tasks. I built environments that check whether agents’ programs reproduce the original software’s outputs on unseen inputs.</li>
+        </ul>
         <details class="experiment">
-          <summary>What happened when we relaxed task validation?</summary>
-          <p>Removing the output comparison check gave us 3,348 tasks instead of 3,000, but 8% were invalid. Terminal-Bench 2 pass@1 fell from 53.56% to 48.31%. Training token budgets also differed in this <a href="https://arxiv.org/html/2610.02710v2#A8.T20">separate experiment</a>, so the score gap may reflect both factors.</p>
+          <summary>How did the choice of SWR training data affect agent performance?</summary>
+          <p>We drew 3,000 training examples with replacement from 1,422 distinct verified trajectories. At a fixed token budget, increasing the number of distinct trajectories from 250 to 1,422 raised Terminal-Bench 2 pass@1 from <strong>48.31% to 53.56%</strong>. Training on verified solutions also beat training on failed attempts by 6.74 percentage points with the same teacher and token budget.</p>
+          <div class="controls">
+            <table class="comparison">
+              <caption>Trajectory diversity · <a href="https://arxiv.org/html/2610.02710v2#A5.T11">Table 11</a></caption>
+              <thead><tr><th scope="col">Distinct verified trajectories</th><th scope="col">Pass@1</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">250</th><td>48.31%</td></tr>
+                <tr><th scope="row">500</th><td>49.06%</td></tr>
+                <tr><th scope="row">838</th><td>50.56%</td></tr>
+                <tr><th scope="row">1,422</th><td><strong>53.56%</strong></td></tr>
+              </tbody>
+            </table>
+            <table class="comparison">
+              <caption>Training data source · <a href="https://arxiv.org/html/2610.02710v2#A5.T10">Table 10</a></caption>
+              <thead><tr><th scope="col">Training data</th><th scope="col">Pass@1</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Base model (no tuning)</th><td>47.94%</td></tr>
+                <tr><th scope="row">Failed SWR attempts</th><td>46.82%</td></tr>
+                <tr><th scope="row">TMax-15K</th><td>49.06%</td></tr>
+                <tr><th scope="row">Verified SWR solutions</th><td><strong>53.56%</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><small>Qwen3.8-27B on Terminal-Bench 2, averaged over three seeds. Each fine-tuning run used 88.48M assistant tokens for the training loss.</small></p>
+          <details class="experiment">
+            <summary>What happened when we relaxed task validation?</summary>
+            <p>Removing the output comparison check gave us 3,348 tasks instead of 3,000, but 8% were invalid. Terminal-Bench 2 pass@1 fell from 53.56% to 48.31%. Training token budgets also differed in this <a href="https://arxiv.org/html/2610.02710v2#A8.T20">separate experiment</a>, so the score gap may reflect both factors.</p>
+          </details>
         </details>
-        <p>I also contributed to <a href="https://arxiv.org/abs/2610.02826">Recursive Self-Rewrite</a>. We expanded 2,001 successful trajectories into 11,094 training examples. Fine-tuning Qwen3.8-27B on these examples raised Terminal-Bench 2 <strong>pass@3 from 57.0% to 74.2%</strong>.</p>
+        <details class="experiment">
+          <summary>How did we turn successful attempts into more training examples?</summary>
+          <p>I also contributed to <a href="https://arxiv.org/abs/2610.02826">Recursive Self-Rewrite</a>. We expanded 2,001 successful trajectories into 11,094 training examples. Fine-tuning Qwen3.8-27B on these examples raised Terminal-Bench 2 <strong>pass@3 from 57.0% to 74.2%</strong>.</p>
+        </details>
       </article>
       <article class="experience-entry">
         <h3>Robotics Algorithm Intern · <a href="https://x2robot.com/">X Square Robot</a></h3>
