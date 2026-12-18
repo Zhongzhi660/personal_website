@@ -37,7 +37,6 @@
       "lhtb_tasks": 5,
       "source": "https://arxiv.org/html/2610.17616v1"
     },
-    "reported_downloads_min": 79000,
     "citations": 43,
     "combined_post_views": 12800000,
     "impact_snapshot": "2026-11",
@@ -75,7 +74,14 @@
       "procedure_following": "https://arxiv.org/abs/2611.10884"
     },
     "tldr_ai": "https://ai.tldr.tech/p/2026-07-14-tldr-ai",
-    "reported_musk_posts": 3
+    "reported_musk_posts": 3,
+    "hugging_face": {
+      "repo": "IntelligenceLab/Long-Horizon-Terminal-Bench",
+      "all_time": 83818,
+      "likes": 39,
+      "source": "https://huggingface.co/api/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench?expand=downloadsAllTime&expand=downloads&expand=likes",
+      "last_30_days": 10517
+    }
   },
   "rst": {
     "role": "Co-first author, listed first",
@@ -99,10 +105,6 @@
       "tmax_new_dataset_mean": 65.6,
       "source": "https://arxiv.org/html/2606.23321v2"
     },
-    "original_task_and_trajectory_reported_downloads_min": 23000,
-    "laion_subset_reported_downloads_min": 44000,
-    "impact_snapshot": "2026-11",
-    "impact_source": "User-provided RST impact slide, 微信图片_20261124171125_500_2.png",
     "depth_audit": "https://arxiv.org/html/2611.01927v1",
     "ablation": {
       "source": "https://arxiv.org/html/2608.05466v4#S5.T3",
@@ -148,7 +150,64 @@
       "Terminal-Universe": "https://arxiv.org/html/2609.04148",
       "EvoMCP": "https://arxiv.org/html/2610.41479"
     },
-    "alpha_signal": "https://alphasignal.ai/deep_dive/when-to-gate-recursive-terminal-task-synthesis"
+    "alpha_signal": "https://alphasignal.ai/deep_dive/when-to-gate-recursive-terminal-task-synthesis",
+    "hugging_face": {
+      "tasks": {
+        "repo": "Zhongzhi1228/Recursive-Task-Synthesis",
+        "all_time": 30709,
+        "likes": 18,
+        "source": "https://huggingface.co/api/datasets/Zhongzhi1228/Recursive-Task-Synthesis?expand=downloadsAllTime&expand=downloads&expand=likes",
+        "last_30_days": 1503
+      },
+      "trajectories": {
+        "repo": "Zhongzhi1228/Recursive-Task-Synthesis-Trajectories",
+        "all_time": 6015,
+        "likes": 5,
+        "source": "https://huggingface.co/api/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories?expand=downloadsAllTime&expand=downloads&expand=likes",
+        "last_30_days": 814
+      },
+      "original_datasets": {
+        "all_time": 36724,
+        "last_30_days": 2317
+      },
+      "terminal_bench_hard": {
+        "repo": "Zhongzhi1228/Terminal-Bench-Hard",
+        "all_time": 11962,
+        "likes": 0,
+        "source": "https://huggingface.co/api/datasets/Zhongzhi1228/Terminal-Bench-Hard?expand=downloadsAllTime&expand=downloads&expand=likes",
+        "last_30_days": 3424
+      },
+      "checkpoints": [
+        {
+          "repo": "Zhongzhi1228/Qwen3.5-27B-SFT",
+          "all_time": 151,
+          "likes": 1,
+          "source": "https://huggingface.co/api/models/Zhongzhi1228/Qwen3.5-27B-SFT?expand=downloadsAllTime&expand=downloads&expand=likes",
+          "last_30_days": 11
+        },
+        {
+          "repo": "Zhongzhi1228/Qwen3.5-122B-A10B-SFT",
+          "all_time": 440,
+          "likes": 1,
+          "source": "https://huggingface.co/api/models/Zhongzhi1228/Qwen3.5-122B-A10B-SFT?expand=downloadsAllTime&expand=downloads&expand=likes",
+          "last_30_days": 257
+        },
+        {
+          "repo": "Zhongzhi1228/Qwen3.5-27B-RL",
+          "all_time": 119,
+          "likes": 1,
+          "source": "https://huggingface.co/api/models/Zhongzhi1228/Qwen3.5-27B-RL?expand=downloadsAllTime&expand=downloads&expand=likes",
+          "last_30_days": 11
+        }
+      ],
+      "laion_subset": {
+        "repo": "laion/rts-1k-rootless-apptainer",
+        "all_time": 45987,
+        "likes": 0,
+        "source": "https://huggingface.co/api/datasets/laion/rts-1k-rootless-apptainer?expand=downloadsAllTime&expand=downloads&expand=likes",
+        "last_30_days": 1159
+      }
+    }
   },
   "less_is_enough": {
     "role": "Co-first author, listed first",
@@ -280,10 +339,20 @@
     "venues": 14
   },
   "notes": [
-    "Download counts are historical platform-reported snapshots, not unique users or established lifetime totals. The exact rolling window is not visible in the supplied slides.",
+    "Hugging Face reports cumulative downloads and downloads in the preceding 30 days. These figures measure activity, not unique users.",
     "Do not sum downloads from original datasets and mirrors or interpret them as independent users.",
     "49.44 is the public RST result. The revised user PDF's 49.81 was replaced to match the published paper.",
     "Scholar snapshot and scholarship date follow the latest supplied PDF, which supersedes the older main.tex.",
     "Core contribution and equal contribution are distinct author designations."
-  ]
+  ],
+  "hugging_face": {
+    "checked_at_utc": "2026-12-18T04:38:21Z",
+    "checked_date_pacific": "2026-12-17",
+    "fields": {
+      "all_time": "downloadsAllTime",
+      "last_30_days": "downloads"
+    },
+    "documentation": "https://huggingface.co/docs/huggingface_hub/main/package_reference/hf_api#huggingface_hub.DatasetInfo",
+    "rst_collection_upvotes": 18
+  }
 }

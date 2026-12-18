@@ -442,7 +442,7 @@
       <h2 id="impact">External Adoption &amp; Research Impact</h2>
       <div class="impact-block">
         <h3 class="impact-title" id="lhtb-impact">Long-Horizon-Terminal-Bench</h3>
-        <p class="impact-headline"><a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench"><strong>79K+ downloads</strong></a> reported in November 2026 · <a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ">49 citations</a> as of December 16, 2026</p>
+        <p class="impact-headline"><a href="https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench"><strong>83,818 total downloads</strong></a> as of December 17, 2026 (10,517 in the preceding 30 days) · <a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ">49 citations</a> as of December 16, 2026</p>
         <ul class="impact-list">
           <li><strong>Agent evaluation.</strong> Tencent Hunyuan evaluated its <a href="https://jyyang26.github.io/t1/">122B T1 agent</a> on LHTB. MiniMax published <a href="https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/main/.eval_results/lhtb.yaml">M3 results</a> in its model repository. Our <a href="https://arxiv.org/html/2607.08964v3#S3.SS2">benchmark study</a> also evaluated Moonshot AI’s Kimi K2.6. <a href="https://usenaive.ai/blogs/introducing-vetta">Naive</a> used LHTB to compare the cost of agent systems running the same model.</li>
           <li><strong>Independent studies.</strong> Researchers at <a href="https://arxiv.org/abs/2611.10884">Oxford</a> used an LHTB task to study how agents optimize DuckDB queries. A <a href="https://arxiv.org/abs/2610.17616">Penn and Notre Dame study</a> compared three coding systems on five LHTB tasks. StateHarness earned a mean reward of 0.576, up from 0.427 for unmodified Claude Code.</li>
@@ -452,12 +452,31 @@
       </div>
       <div class="impact-block">
         <h3 class="impact-title" id="rst-impact">Recursive Synthesis for Long-Horizon Terminal Tasks</h3>
-        <p class="impact-headline"><strong>23K+ downloads</strong> across the original <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">tasks</a> and <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">trajectories</a> in November 2026 · <a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ">34 citations</a> as of December 16, 2026</p>
+        <p class="impact-headline"><strong>36,724 total downloads</strong> across the original <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">tasks</a> and <a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">trajectories</a> as of December 17, 2026 · <a href="https://scholar.google.com/citations?user=tZTDtW4AAAAJ">34 citations</a> as of December 16, 2026</p>
+        <details class="experiment" id="rst-downloads">
+          <summary>Hugging Face downloads by dataset and checkpoint</summary>
+          <table>
+            <caption><a href="https://huggingface.co/collections/Zhongzhi1228/recursive-synthesis-for-long-horizon-terminal-tasks">RST collection</a> and LAION subset · December 17, 2026</caption>
+            <thead><tr><th scope="col">Resource</th><th scope="col">All time</th><th scope="col">Last 30 days</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis">Terminal tasks</a></th><td>30,709</td><td>1,503</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/datasets/Zhongzhi1228/Recursive-Task-Synthesis-Trajectories">Agent trajectories</a></th><td>6,015</td><td>814</td></tr>
+              <tr><th scope="row"><strong>Both RST datasets</strong></th><td><strong>36,724</strong></td><td><strong>2,317</strong></td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="row"><a href="https://huggingface.co/datasets/laion/rts-1k-rootless-apptainer">LAION subset</a></th><td>45,987</td><td>1,159</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/datasets/Zhongzhi1228/Terminal-Bench-Hard">Terminal-Bench Hard</a></th><td>11,962</td><td>3,424</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/Zhongzhi1228/Qwen3.5-27B-SFT">Qwen3.5-27B SFT</a></th><td>151</td><td>11</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/Zhongzhi1228/Qwen3.5-122B-A10B-SFT">Qwen3.5-122B-A10B SFT</a></th><td>440</td><td>257</td></tr>
+              <tr><th scope="row"><a href="https://huggingface.co/Zhongzhi1228/Qwen3.5-27B-RL">Qwen3.5-27B RL</a></th><td>119</td><td>11</td></tr>
+            </tbody>
+          </table>
+        </details>
         <ul class="impact-list">
           <li><strong>Independent training comparison.</strong> Ai2 and the University of Washington trained Qwen3.5-9B on 12 existing datasets using the same <a href="https://arxiv.org/html/2606.23321v2#S4.T2">TMax training recipe</a>. RST had the highest mean score among those 12 on Terminal-Bench Lite (<strong>63.4 ± 1.8</strong>). The authors’ new TMax-13k dataset scored 65.6 ± 2.0.</li>
           <li><strong>Task depth.</strong> Researchers from Microsoft Research, IBM Research, Notre Dame and CMU <a href="https://arxiv.org/abs/2611.01927">audited six datasets</a>. RST had the deepest tasks among the four synthetic datasets. The audit also found room for improvement. Of the RST tasks the agent solved, 79% required at most three turns after independent actions were grouped together.</li>
           <li><strong>Follow-up research.</strong> Microsoft Research collaborators used RST and Environment Evolution to design a baseline for <a href="https://arxiv.org/html/2610.14163">AutoEnvScaling</a>. Alibaba’s Qwen team compared <a href="https://arxiv.org/html/2609.04148">Terminal-Universe</a> against RST-27B. The <a href="https://arxiv.org/html/2610.41479">EvoMCP</a> authors at Shanghai Jiao Tong University and Ant Group cite RST’s reuse of verified tasks as a starting point for their work.</li>
-          <li><strong>Dataset reuse.</strong> <a href="https://huggingface.co/datasets/PrimeIntellect/Recursive-Task-Synthesis">Prime Intellect</a> released a patched version, the <a href="https://huggingface.co/datasets/TMaxxx/agent-task-recursive-task-synthesis">TMax team</a> repackaged the tasks, and <a href="https://huggingface.co/datasets/open-athena/recursive-task-synthesis-glm-5.3-rollouts">OpenAthena</a> published GLM-5.3 trajectories. <a href="https://huggingface.co/datasets/laion/rts-1k-rootless-apptainer">LAION’s 984-task subset</a> separately recorded <strong>44K+ downloads</strong> in November 2026.</li>
+          <li><strong>Dataset reuse.</strong> <a href="https://huggingface.co/datasets/PrimeIntellect/Recursive-Task-Synthesis">Prime Intellect</a> released a patched version, the <a href="https://huggingface.co/datasets/TMaxxx/agent-task-recursive-task-synthesis">TMax team</a> repackaged the tasks, and <a href="https://huggingface.co/datasets/open-athena/recursive-task-synthesis-glm-5.3-rollouts">OpenAthena</a> published GLM-5.3 trajectories. <a href="https://huggingface.co/datasets/laion/rts-1k-rootless-apptainer">LAION’s 984-task subset</a> separately recorded <strong>45,987 total downloads</strong> as of December 17, 2026.</li>
           <li><strong>Technical coverage.</strong> <a href="https://alphasignal.ai/deep_dive/when-to-gate-recursive-terminal-task-synthesis">AlphaSignal</a> examined when to use recursive synthesis and how to validate the resulting tasks.</li>
         </ul>
       </div>
